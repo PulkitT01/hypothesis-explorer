@@ -9,7 +9,6 @@ This follows Heger et al. (2024), https://doi.org/10.1007/978-3-031-63536-6_1. T
 and decomposition change the concept, and operationalization says what is actually tested.
 """
 
-from datetime import date
 from enum import StrEnum
 from pathlib import Path
 from typing import Literal, Self
@@ -198,15 +197,6 @@ class HiKnowledgeEntry(Model):
     label: Verdict
 
 
-class Review(Model):
-    """A comment from checking the draft against the PDF, and what changed."""
-
-    row: str
-    checked_on: date
-    comment: str
-    response: str
-
-
 class Paper(Model):
     id: str
     citation: Citation
@@ -216,7 +206,6 @@ class Paper(Model):
     context: list[Statement]
     evidence: list[Statement]
     tests: list[Test]
-    review: list[Review] = []
 
     @property
     def statements(self) -> list[Statement]:
@@ -227,8 +216,6 @@ class Paper(Model):
         ids = [x.id for x in [*self.statements, *self.tests]]
         if len(ids) != len(set(ids)):
             raise ValueError("an ID is used twice")
-        if unknown := {r.row for r in self.review} - set(ids):
-            raise ValueError(f"review of unknown rows: {unknown}")
         sources = [s.source for s in self.statements]
         sources += [x.source for t in self.tests for x in (t.operationalization, t.evidence)]
         pages = range(self.citation.first_page, self.citation.last_page + 1)

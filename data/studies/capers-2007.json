@@ -1,0 +1,615 @@
+{
+  "id": "capers-2007",
+  "citation": {
+    "authors": [
+      "Capers RS",
+      "Selsky R",
+      "Bugbee GJ",
+      "White JC"
+    ],
+    "year": 2007,
+    "title": "Aquatic plant community invasibility and scale-dependent patterns in native and invasive species richness",
+    "journal": "Ecology",
+    "volume": 88,
+    "issue": 12,
+    "first_page": 3135,
+    "last_page": 3143,
+    "doi": "10.1890/06-1911.1"
+  },
+  "hi_knowledge": [
+    {
+      "measure": "Number of exotic species",
+      "label": "questioned"
+    }
+  ],
+  "hypothesis": [
+    {
+      "id": "Capers-H1",
+      "field": "Core claim",
+      "text": "Communities with many native species resist invasion, so where there are more native species there should be fewer invasive ones.",
+      "source": {
+        "page": 3135,
+        "where": "p. 3135, Introduction, paragraph 1",
+        "phrase": "many native species can resist invasion"
+      }
+    },
+    {
+      "id": "Capers-H2",
+      "field": "Mechanism",
+      "text": "Competition: more native species fill more of the available niches and leave less room for newcomers.",
+      "source": {
+        "page": 3135,
+        "where": "p. 3135, Introduction, paragraph 1",
+        "phrase": "that more species would more fully occupy available"
+      }
+    },
+    {
+      "id": "Capers-H3",
+      "field": "Who invades",
+      "text": "Plants listed as invasive or potentially invasive by the Connecticut Invasive Plants Council, plus *Glossostigma cleistanthum*.",
+      "source": {
+        "page": 3137,
+        "where": "p. 3137, Analysis, paragraph 5",
+        "phrase": "or potentially invasive by the Connecticut Invasive"
+      }
+    },
+    {
+      "id": "Capers-H4",
+      "field": "Who resists",
+      "text": "The native submerged and floating-leaved plants.",
+      "source": {
+        "page": 3135,
+        "where": "p. 3135, Abstract",
+        "phrase": "as evidence that native plants can"
+      }
+    },
+    {
+      "id": "Capers-H5",
+      "field": "Expected pattern",
+      "text": "The correlation between native and invasive species richness is negative in small plots, where neighbours compete, and positive across large areas, where conditions vary more.",
+      "source": {
+        "page": 3135,
+        "where": "p. 3135, Introduction, paragraph 2",
+        "phrase": "organisms at small spatial scales, produces the"
+      }
+    },
+    {
+      "id": "Capers-H6",
+      "field": "Second version",
+      "text": "How densely native plants grow may matter, separately from how many species there are.",
+      "note": "The paper says it compares density with invasive richness. Test 6 uses the occurrence of single species instead.",
+      "source": {
+        "page": 3136,
+        "where": "p. 3136, Introduction, paragraph 3",
+        "phrase": "separate from species richness, was related to richness of"
+      }
+    },
+    {
+      "id": "Capers-H7",
+      "field": "Side hypothesis",
+      "text": "Environmental heterogeneity grows with area and explains why the link turns from negative to positive.",
+      "note": "This explains the scale effect. It isn't biotic resistance itself.",
+      "source": {
+        "page": 3136,
+        "where": "p. 3136, Introduction, paragraph 3",
+        "phrase": "environmental heterogeneity increases at large spatial"
+      }
+    }
+  ],
+  "operationalization": [
+    {
+      "id": "Capers-M1",
+      "field": "Design",
+      "text": "Survey from small boats. All species present were recorded by eye and with a long-handled rake.",
+      "note": "The paper doesn't mention any manipulation, so we read it as a purely observational study. It shows which species occur together, not what causes it.",
+      "source": {
+        "page": 3136,
+        "where": "p. 3136, Surveys, paragraph 2",
+        "phrase": "Surveys were conducted from small boats and"
+      }
+    },
+    {
+      "id": "Capers-M2",
+      "field": "Plot",
+      "text": "A circle 2 m across, at 10 points along a line from the shore to 80 m out.",
+      "note": "The abstract's 3 m² is the area of this circle (3.14 m²).",
+      "source": {
+        "page": 3136,
+        "where": "p. 3136, Surveys, paragraph 2",
+        "phrase": "circle with a 2 m diameter, centered on the sampling"
+      }
+    },
+    {
+      "id": "Capers-M3",
+      "field": "Density score",
+      "text": "Each species is ranked from 1 (a single stem) to 5 (dominant). A plot gets the rank of its most abundant native species.",
+      "note": "The ranks are described on p. 3136, Surveys, paragraph 2. Rank 1 is a single stem and rank 2 a few stems, but 3 to 5 are only described as common, abundant and dominant. So the score is partly a judgement.",
+      "source": {
+        "page": 3137,
+        "where": "p. 3137, Analysis, paragraph 3",
+        "phrase": "sample was assigned the value of the most abundant"
+      }
+    }
+  ],
+  "context": [
+    {
+      "id": "Capers-X1",
+      "field": "Place",
+      "text": "103 lakes and ponds in Connecticut, USA.",
+      "source": {
+        "page": 3136,
+        "where": "p. 3136, Surveys, paragraph 1",
+        "phrase": "A total of 103 water bodies were surveyed for"
+      }
+    },
+    {
+      "id": "Capers-X2",
+      "field": "Time",
+      "text": "Late June to late September in 2004 and 2005.",
+      "source": {
+        "page": 3136,
+        "where": "p. 3136, Surveys, paragraph 1",
+        "phrase": "the period from late June to late September in 2004 and"
+      }
+    },
+    {
+      "id": "Capers-X3",
+      "field": "Species",
+      "text": "87 native and 8 invasive plant species, with 1 to 27 native species per lake.",
+      "source": {
+        "page": 3137,
+        "where": "p. 3137, Results, paragraph 1",
+        "phrase": "A total of 87 native aquatic plant taxa and 8 invasive"
+      }
+    },
+    {
+      "id": "Capers-X4",
+      "field": "Spread of invasive plants",
+      "text": "Found in 63 of the 103 lakes. 33 of these had only one invasive species.",
+      "source": {
+        "page": 3137,
+        "where": "p. 3137, Results, paragraph 1",
+        "phrase": "occurred in a total of 63 lakes"
+      }
+    },
+    {
+      "id": "Capers-X5",
+      "field": "Choice of lakes",
+      "text": "Not random. Large lakes and lakes with boat ramps are over-represented.",
+      "source": {
+        "page": 3136,
+        "where": "p. 3136, Surveys, paragraph 1",
+        "phrase": "Lakes were selected nonrandomly, but included water"
+      }
+    },
+    {
+      "id": "Capers-X6",
+      "field": "Key condition: scale",
+      "text": "The same comparison is made in plots, in whole lakes and in counties.",
+      "source": {
+        "page": 3137,
+        "where": "p. 3137, Analysis, paragraph 1",
+        "phrase": "three spatial scales: in sampling plots within lakes where"
+      }
+    },
+    {
+      "id": "Capers-X7",
+      "field": "Key condition: disturbance",
+      "text": "Waves, ice, water levels, boats and grazing disturb these plants, which may make competition less important.",
+      "note": "An argument in the paper, not something it measured.",
+      "source": {
+        "page": 3136,
+        "where": "p. 3136, Introduction, paragraph 4",
+        "phrase": "these communities from approaching equilibrial"
+      }
+    },
+    {
+      "id": "Capers-X8",
+      "field": "Status of the disturbance argument",
+      "text": "The authors believe disturbance is important, but say that a direct link between disturbance and invasion hasn't been demonstrated for aquatic plants.",
+      "note": "Not demonstrated doesn't mean that there is no link.",
+      "source": {
+        "page": 3141,
+        "where": "p. 3141, Discussion, paragraph 6",
+        "phrase": "though a direct connection between invasibility of"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "Capers-E1",
+      "field": "Authors' conclusion",
+      "text": "Native species richness doesn't cause resistance in these lakes. But where native plants grow densely, they may limit how far at least some invasive species spread within a lake.",
+      "note": "The density part comes from test 6, which we count as Neutral. The Excel labels the whole paper Questioned.",
+      "source": {
+        "page": 3140,
+        "where": "p. 3140, Discussion, paragraph 1",
+        "phrase": "nonnative invasion is not caused by native species"
+      }
+    }
+  ],
+  "tests": [
+    {
+      "id": "Capers-T1",
+      "hypothesis": {
+        "version": "More native species in a plot, fewer invasive species.",
+        "invaders": "invasive plants",
+        "invader_origin": "introduced",
+        "resisters": "native plants",
+        "resister_origin": "native",
+        "comes_from": "number of species",
+        "works_by": "competition"
+      },
+      "operationalization": {
+        "native_side": "Number of native species in the plot",
+        "invader_side": "Number of invasive species in the plot",
+        "method": "Plots within each of 60 lakes, leaving out plots with no plants. One Pearson correlation per lake, with Bonferroni adjustment.",
+        "success": "number of invasive species",
+        "scale": "plot",
+        "design": "survey",
+        "source": {
+          "page": 3137,
+          "where": "p. 3137, Analysis, paragraph 1",
+          "phrase": "we removed from the within-lake analysis all samples in"
+        }
+      },
+      "evidence": {
+        "result": "Negative in 16 lakes (r from −0.19 to −0.90), positive in 7 (r from 0.28 to 0.61), no significant link in the other 37.",
+        "statistics": [],
+        "verdict": "questioned",
+        "uncertainty": [
+          {
+            "by": "decision",
+            "text": "Questioned. Only 16 of the 60 lakes show the predicted pattern."
+          },
+          {
+            "by": "ours",
+            "text": "leaving out empty plots can create a negative link by itself. In the plots that remain, a plot without native plants always has an invasive species."
+          }
+        ],
+        "source": {
+          "page": 3137,
+          "where": "p. 3137, Results, Native–invasive correlation, paragraph 1. The 37 is in the Abstract on p. 3135",
+          "phrase": "invasives occurred in samples. Correlation was negative"
+        }
+      }
+    },
+    {
+      "id": "Capers-T2",
+      "hypothesis": {
+        "version": "More native species in a plot, fewer invasive species.",
+        "invaders": "invasive plants",
+        "invader_origin": "introduced",
+        "resisters": "native plants",
+        "resister_origin": "native",
+        "comes_from": "number of species",
+        "works_by": "competition"
+      },
+      "operationalization": {
+        "native_side": "Number of native species in the plot",
+        "invader_side": "Number of invasive species in the plot",
+        "method": "1654 plots that contain an invasive species, from all 60 lakes together. Pearson correlation.",
+        "success": "number of invasive species",
+        "scale": "plot",
+        "design": "survey",
+        "source": {
+          "page": 3138,
+          "where": "p. 3138, Results, Native–invasive correlation, paragraph 2 (starts on p. 3137)",
+          "phrase": "to locations where invasives were recorded"
+        }
+      },
+      "evidence": {
+        "result": "No link (r = 0.02, P = 0.40). With all 5644 plots r = 0.19, which the authors put down to plots with no plants.",
+        "statistics": [
+          {
+            "about": "native and invasive richness in plots",
+            "name": "r",
+            "value": 0.02,
+            "p": "= 0.40"
+          }
+        ],
+        "verdict": "questioned",
+        "uncertainty": [
+          {
+            "by": "ours",
+            "text": "every plot in this test already has an invasive species, so it can't show whether native plants keep them out completely. The plots that could show it, with native plants but no invasive species, are left out. There were at least 1326 of them (2980 plots with native plants minus 1654 with invasive species)."
+          }
+        ],
+        "source": {
+          "page": 3138,
+          "where": "p. 3138, Results, Native–invasive correlation, paragraph 2 (starts on p. 3137), and Fig. 2A on p. 3139",
+          "phrase": "to locations where invasives were recorded"
+        }
+      }
+    },
+    {
+      "id": "Capers-T3",
+      "hypothesis": {
+        "version": "More native species in a lake, fewer invasive species.",
+        "invaders": "invasive plants",
+        "invader_origin": "introduced",
+        "resisters": "native plants",
+        "resister_origin": "native",
+        "comes_from": "number of species",
+        "works_by": "competition"
+      },
+      "operationalization": {
+        "native_side": "Number of native species in the lake",
+        "invader_side": "Number of invasive species in the lake",
+        "method": "63 lakes with invasive species. Pearson correlation.",
+        "success": "number of invasive species",
+        "scale": "lake",
+        "design": "survey",
+        "source": {
+          "page": 3137,
+          "where": "p. 3137, Analysis, paragraph 1",
+          "phrase": "three spatial scales: in sampling plots within lakes where"
+        }
+      },
+      "evidence": {
+        "result": "No link (r = 0.006, P = 0.96). Mean richness per plot shows no link either.",
+        "statistics": [
+          {
+            "about": "native and invasive richness in lakes",
+            "name": "r",
+            "value": 0.006,
+            "p": "= 0.96"
+          }
+        ],
+        "verdict": "questioned",
+        "uncertainty": [
+          {
+            "by": "ours",
+            "text": "the 40 lakes without invasive species are left out. The text and the caption of Fig. 2B don't match: r = 0.010 and P = 0.45 in the text, r = 0.10 and P = 0.46 in the caption. Both P values fit r = 0.10, so the r in the text probably has a zero too many."
+          }
+        ],
+        "source": {
+          "page": 3138,
+          "where": "p. 3138, Results, Native–invasive correlation, paragraph 2, and Fig. 2B and 2C on p. 3139",
+          "phrase": "when all lakes with invasive species were included"
+        }
+      }
+    },
+    {
+      "id": "Capers-T4",
+      "hypothesis": {
+        "version": "More native species in a county, fewer invasive species.",
+        "invaders": "invasive plants",
+        "invader_origin": "introduced",
+        "resisters": "native plants",
+        "resister_origin": "native",
+        "comes_from": "number of species",
+        "works_by": "competition"
+      },
+      "operationalization": {
+        "native_side": "Number of native species in the county's lakes",
+        "invader_side": "Number of invasive species in the county's lakes",
+        "method": "8 counties. Pearson correlation.",
+        "success": "number of invasive species",
+        "scale": "county",
+        "design": "survey",
+        "source": {
+          "page": 3137,
+          "where": "p. 3137, Analysis, paragraph 1",
+          "phrase": "three spatial scales: in sampling plots within lakes where"
+        }
+      },
+      "evidence": {
+        "result": "No significant link (r = 0.51, P = 0.20). Mean richness per lake shows none either (r = −0.48, P = 0.22).",
+        "statistics": [
+          {
+            "about": "native and invasive richness in counties",
+            "name": "r",
+            "value": 0.51,
+            "p": "= 0.20"
+          },
+          {
+            "about": "mean richness per lake",
+            "name": "r",
+            "value": -0.48,
+            "p": "= 0.22"
+          }
+        ],
+        "verdict": "questioned",
+        "uncertainty": [
+          {
+            "by": "ours",
+            "text": "with 8 counties, only a correlation stronger than about 0.7 would be significant, so this test says little. For mean richness, the text gives r = −0.48 and the caption of Fig. 2E gives r = −0.44, both with P = 0.22. That P value fits r = −0.48. With r = −0.44 it would be P = 0.28."
+          }
+        ],
+        "source": {
+          "page": 3138,
+          "where": "p. 3138, Results, Native–invasive correlation, paragraph 3, and Fig. 2D and 2E on p. 3139",
+          "phrase": "Native and invasive richness in counties were not"
+        }
+      }
+    },
+    {
+      "id": "Capers-T5",
+      "hypothesis": {
+        "version": "Where native plants grow, invasive species are less likely.",
+        "invaders": "invasive plants",
+        "invader_origin": "introduced",
+        "resisters": "native plants",
+        "resister_origin": "native",
+        "comes_from": "presence",
+        "works_by": "competition"
+      },
+      "operationalization": {
+        "native_side": "Any native plant in the plot, yes or no",
+        "invader_side": "Whether each of six invasive species occurs in the plot",
+        "method": "5644 plots from 60 lakes, including plots with no plants. One logistic regression per invasive species.",
+        "success": "occurrence of an invasive species",
+        "scale": "plot",
+        "design": "survey",
+        "source": {
+          "page": 3137,
+          "where": "p. 3137, Analysis, paragraph 3",
+          "phrase": "whether native plants were absent or present"
+        }
+      },
+      "evidence": {
+        "result": "The opposite for five species, which are more likely where native plants grow. No link for *Najas minor* (P = 0.39).",
+        "statistics": [
+          {
+            "about": "occurrence of Najas minor",
+            "p": "= 0.39"
+          }
+        ],
+        "verdict": "questioned",
+        "uncertainty": [
+          {
+            "by": "authors",
+            "text": "native and invasive plants may simply favour the same places (p. 3140)."
+          },
+          {
+            "by": "ours",
+            "text": "the abstract reads this as evidence about richness, but the test only uses presence. It also keeps the empty plots that were dropped from test 1 for causing false positive links."
+          }
+        ],
+        "source": {
+          "page": 3138,
+          "where": "p. 3138, Results, Invasive species response, and Table 1A on p. 3140",
+          "phrase": "where native plants occurred, and there was no"
+        }
+      }
+    },
+    {
+      "id": "Capers-T6",
+      "hypothesis": {
+        "version": "Where native plants grow more densely, invasive species are less likely.",
+        "invaders": "invasive plants",
+        "invader_origin": "introduced",
+        "resisters": "native plants",
+        "resister_origin": "native",
+        "comes_from": "density",
+        "works_by": "competition"
+      },
+      "operationalization": {
+        "native_side": "Density score (1 to 5) of the most abundant native species in the plot",
+        "invader_side": "Whether each of six invasive species occurs in the plot",
+        "method": "2980 plots with native plants. One logistic regression per invasive species.",
+        "success": "occurrence of an invasive species",
+        "scale": "plot",
+        "design": "survey",
+        "source": {
+          "page": 3137,
+          "where": "p. 3137, Analysis, paragraph 3",
+          "phrase": "sample was assigned the value of the most abundant"
+        }
+      },
+      "evidence": {
+        "result": "Less likely for three species (*Glossostigma cleistanthum*, *Myriophyllum heterophyllum*, *Najas minor*). No effect on the other three, which the authors call serious nuisances (p. 3140).",
+        "statistics": [],
+        "verdict": "neutral",
+        "uncertainty": [
+          {
+            "by": "decision",
+            "text": "Neutral. Density isn't the number of species, so this result doesn't count for or against the hypothesis. The authors still see it as their main sign of resistance (Capers-E1)."
+          },
+          {
+            "by": "authors",
+            "text": "the *Glossostigma* result comes from the habitat it prefers (p. 3140)."
+          },
+          {
+            "by": "ours",
+            "text": "the density score is partly judged by eye (Capers-M3). The \"Odds ratio\" column in Table 1 holds chi-square values, so don't quote it as odds ratios."
+          }
+        ],
+        "source": {
+          "page": 3138,
+          "where": "p. 3138, Results, Invasive species response, Table 1B on p. 3140 and Fig. 3 on p. 3141",
+          "phrase": "This indicates that density may provide"
+        }
+      }
+    },
+    {
+      "id": "Capers-T7",
+      "hypothesis": {
+        "version": "Not a test of resistance: do invasive plants reduce native richness?"
+      },
+      "operationalization": {
+        "native_side": "Number of native species in the lake (log scale)",
+        "invader_side": "Invasive plants in the lake, yes or no",
+        "method": "Lakes up to 380 ha. Linear regression of native richness on lake area, comparing the slopes of the two groups.",
+        "scale": "lake",
+        "design": "survey",
+        "source": {
+          "page": 3137,
+          "where": "p. 3137, Analysis, paragraph 2",
+          "phrase": "same rate in lakes with invasive plants as in lakes"
+        }
+      },
+      "evidence": {
+        "result": "Native richness rises with lake area at the same rate in both groups (F = 1.38, P > 0.05).",
+        "statistics": [
+          {
+            "about": "slopes with and without invasive plants",
+            "name": "F",
+            "value": 1.38,
+            "p": "> 0.05"
+          }
+        ],
+        "verdict": "neutral",
+        "uncertainty": [
+          {
+            "by": "ours",
+            "text": "this asks what invaders do to native plants, which is the reverse direction."
+          }
+        ],
+        "source": {
+          "page": 3139,
+          "where": "p. 3139, Results, Effect of invasive species, and Fig. 4 on p. 3142",
+          "phrase": "Thus, we found no evidence that invasive species"
+        }
+      }
+    },
+    {
+      "id": "Capers-T8",
+      "hypothesis": {
+        "version": "Not a test of resistance: do lakes differ more in species where water conditions vary more?"
+      },
+      "operationalization": {
+        "native_side": "Beta diversity of native plants (county richness divided by lake richness)",
+        "invader_side": "Beta diversity of invasive plants",
+        "method": "8 counties. Correlation with the variability and the average of water conditions such as pH, alkalinity and phosphorus.",
+        "scale": "county",
+        "design": "survey",
+        "source": {
+          "page": 3137,
+          "where": "p. 3137, Analysis, paragraph 4",
+          "phrase": "We used the mean beta for each"
+        }
+      },
+      "evidence": {
+        "result": "No link with variability. Native beta diversity rises with average pH (r = 0.90, P = 0.06) and alkalinity (r = 0.92, P = 0.04).",
+        "statistics": [
+          {
+            "about": "native beta diversity and average pH",
+            "name": "r",
+            "value": 0.9,
+            "p": "= 0.06"
+          },
+          {
+            "about": "native beta diversity and alkalinity",
+            "name": "r",
+            "value": 0.92,
+            "p": "= 0.04"
+          }
+        ],
+        "verdict": "neutral",
+        "uncertainty": [
+          {
+            "by": "ours",
+            "text": "this tests the side hypothesis (Capers-H7) and doesn't support it. It also rests on only 8 counties."
+          }
+        ],
+        "source": {
+          "page": 3138,
+          "where": "p. 3138, Results, Beta diversity, paragraph 2",
+          "phrase": "uncorrelated with variation in environmental variables"
+        }
+      }
+    }
+  ]
+}

@@ -306,37 +306,6 @@
       "title": "Origin",
       "type": "string"
     },
-    "Review": {
-      "additionalProperties": false,
-      "description": "A comment from checking the draft against the PDF, and what changed.",
-      "properties": {
-        "row": {
-          "title": "Row",
-          "type": "string"
-        },
-        "checked_on": {
-          "format": "date",
-          "title": "Checked On",
-          "type": "string"
-        },
-        "comment": {
-          "title": "Comment",
-          "type": "string"
-        },
-        "response": {
-          "title": "Response",
-          "type": "string"
-        }
-      },
-      "required": [
-        "row",
-        "checked_on",
-        "comment",
-        "response"
-      ],
-      "title": "Review",
-      "type": "object"
-    },
     "Scale": {
       "enum": [
         "plot",
@@ -580,14 +549,6 @@
         "$ref": "#/$defs/Test"
       },
       "title": "Tests",
-      "type": "array"
-    },
-    "review": {
-      "default": [],
-      "items": {
-        "$ref": "#/$defs/Review"
-      },
-      "title": "Review",
       "type": "array"
     }
   },
