@@ -3,7 +3,9 @@ name = "hypothesis-explorer"
 version = "0.1.0"
 description = "Interactive comparison of one invasion-biology hypothesis across three freshwater studies"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pydantic>=2.14.4",
+]
 
 [dependency-groups]
 dev = ["jsonschema>=4.23", "pytest>=8.3", "ruff>=0.14"]

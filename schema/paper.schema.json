@@ -1,0 +1,606 @@
+{
+  "$defs": {
+    "Caveat": {
+      "additionalProperties": false,
+      "properties": {
+        "by": {
+          "enum": [
+            "authors",
+            "ours",
+            "decision"
+          ],
+          "title": "By",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "by",
+        "text"
+      ],
+      "title": "Caveat",
+      "type": "object"
+    },
+    "Citation": {
+      "additionalProperties": false,
+      "properties": {
+        "authors": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Authors",
+          "type": "array"
+        },
+        "year": {
+          "title": "Year",
+          "type": "integer"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "journal": {
+          "title": "Journal",
+          "type": "string"
+        },
+        "volume": {
+          "title": "Volume",
+          "type": "integer"
+        },
+        "issue": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Issue"
+        },
+        "first_page": {
+          "title": "First Page",
+          "type": "integer"
+        },
+        "last_page": {
+          "title": "Last Page",
+          "type": "integer"
+        },
+        "doi": {
+          "title": "Doi",
+          "type": "string"
+        }
+      },
+      "required": [
+        "authors",
+        "year",
+        "title",
+        "journal",
+        "volume",
+        "first_page",
+        "last_page",
+        "doi"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "ComesFrom": {
+      "enum": [
+        "number of species",
+        "presence",
+        "density",
+        "one strong species",
+        "number of individuals"
+      ],
+      "title": "ComesFrom",
+      "type": "string"
+    },
+    "Design": {
+      "enum": [
+        "survey",
+        "experiment",
+        "tethering experiment"
+      ],
+      "title": "Design",
+      "type": "string"
+    },
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "result": {
+          "title": "Result",
+          "type": "string"
+        },
+        "statistics": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Statistic"
+          },
+          "title": "Statistics",
+          "type": "array"
+        },
+        "verdict": {
+          "$ref": "#/$defs/Verdict"
+        },
+        "uncertainty": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Caveat"
+          },
+          "title": "Uncertainty",
+          "type": "array"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        }
+      },
+      "required": [
+        "result",
+        "verdict",
+        "source"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "HiKnowledgeEntry": {
+      "additionalProperties": false,
+      "description": "How the Hi-Knowledge Excel codes the paper.",
+      "properties": {
+        "measure": {
+          "title": "Measure",
+          "type": "string"
+        },
+        "label": {
+          "$ref": "#/$defs/Verdict"
+        }
+      },
+      "required": [
+        "measure",
+        "label"
+      ],
+      "title": "HiKnowledgeEntry",
+      "type": "object"
+    },
+    "Hypothesis": {
+      "additionalProperties": false,
+      "description": "Which version of the hypothesis a test is about. Differences here are differences in meaning.\n\nThe coded fields are empty if the test isn't about resistance.",
+      "properties": {
+        "version": {
+          "title": "Version",
+          "type": "string"
+        },
+        "invaders": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Invaders"
+        },
+        "invader_origin": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Origin"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "resisters": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Resisters"
+        },
+        "resister_origin": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Origin"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "comes_from": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ComesFrom"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "works_by": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/WorksBy"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "version"
+      ],
+      "title": "Hypothesis",
+      "type": "object"
+    },
+    "Operationalization": {
+      "additionalProperties": false,
+      "description": "How that version was measured. Differences here are differences in measurement.",
+      "properties": {
+        "native_side": {
+          "title": "Native Side",
+          "type": "string"
+        },
+        "invader_side": {
+          "title": "Invader Side",
+          "type": "string"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "success": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Success"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Measure of invasion success. Empty if the test isn't about resistance."
+        },
+        "scale": {
+          "$ref": "#/$defs/Scale"
+        },
+        "design": {
+          "$ref": "#/$defs/Design"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        }
+      },
+      "required": [
+        "native_side",
+        "invader_side",
+        "method",
+        "scale",
+        "design",
+        "source"
+      ],
+      "title": "Operationalization",
+      "type": "object"
+    },
+    "Origin": {
+      "enum": [
+        "native",
+        "introduced",
+        "native and introduced"
+      ],
+      "title": "Origin",
+      "type": "string"
+    },
+    "Review": {
+      "additionalProperties": false,
+      "description": "A comment from checking the draft against the PDF, and what changed.",
+      "properties": {
+        "row": {
+          "title": "Row",
+          "type": "string"
+        },
+        "checked_on": {
+          "format": "date",
+          "title": "Checked On",
+          "type": "string"
+        },
+        "comment": {
+          "title": "Comment",
+          "type": "string"
+        },
+        "response": {
+          "title": "Response",
+          "type": "string"
+        }
+      },
+      "required": [
+        "row",
+        "checked_on",
+        "comment",
+        "response"
+      ],
+      "title": "Review",
+      "type": "object"
+    },
+    "Scale": {
+      "enum": [
+        "plot",
+        "lake",
+        "county",
+        "container",
+        "site"
+      ],
+      "title": "Scale",
+      "type": "string"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "description": "Where to look something up in the paper.",
+      "properties": {
+        "page": {
+          "description": "The journal's printed page, not the page count of the PDF.",
+          "title": "Page",
+          "type": "integer"
+        },
+        "where": {
+          "title": "Where",
+          "type": "string"
+        },
+        "phrase": {
+          "description": "Search phrase that appears once in the paper, on this page.",
+          "title": "Phrase",
+          "type": "string"
+        }
+      },
+      "required": [
+        "page",
+        "where",
+        "phrase"
+      ],
+      "title": "Source",
+      "type": "object"
+    },
+    "Statement": {
+      "additionalProperties": false,
+      "description": "One checked statement about a paper.",
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "text": {
+          "description": "What the paper says.",
+          "title": "Text",
+          "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "What we conclude from it.",
+          "title": "Note"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        }
+      },
+      "required": [
+        "id",
+        "field",
+        "text",
+        "source"
+      ],
+      "title": "Statement",
+      "type": "object"
+    },
+    "Statistic": {
+      "additionalProperties": false,
+      "description": "A number printed in the paper.",
+      "properties": {
+        "about": {
+          "title": "About",
+          "type": "string"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "enum": [
+                "r",
+                "F"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "p": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "P"
+        }
+      },
+      "required": [
+        "about"
+      ],
+      "title": "Statistic",
+      "type": "object"
+    },
+    "Success": {
+      "enum": [
+        "number of invasive species",
+        "occurrence of an invasive species",
+        "proportion of pools invaded",
+        "invader density",
+        "invader dominance",
+        "invader abundance",
+        "predation pressure on the invader"
+      ],
+      "title": "Success",
+      "type": "string"
+    },
+    "Test": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "hypothesis": {
+          "$ref": "#/$defs/Hypothesis"
+        },
+        "operationalization": {
+          "$ref": "#/$defs/Operationalization"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        }
+      },
+      "required": [
+        "id",
+        "hypothesis",
+        "operationalization",
+        "evidence"
+      ],
+      "title": "Test",
+      "type": "object"
+    },
+    "Verdict": {
+      "enum": [
+        "supported",
+        "undecided",
+        "questioned",
+        "neutral"
+      ],
+      "title": "Verdict",
+      "type": "string"
+    },
+    "WorksBy": {
+      "enum": [
+        "competition",
+        "predation"
+      ],
+      "title": "WorksBy",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "citation": {
+      "$ref": "#/$defs/Citation"
+    },
+    "hi_knowledge": {
+      "items": {
+        "$ref": "#/$defs/HiKnowledgeEntry"
+      },
+      "title": "Hi Knowledge",
+      "type": "array"
+    },
+    "hypothesis": {
+      "items": {
+        "$ref": "#/$defs/Statement"
+      },
+      "title": "Hypothesis",
+      "type": "array"
+    },
+    "operationalization": {
+      "items": {
+        "$ref": "#/$defs/Statement"
+      },
+      "title": "Operationalization",
+      "type": "array"
+    },
+    "context": {
+      "items": {
+        "$ref": "#/$defs/Statement"
+      },
+      "title": "Context",
+      "type": "array"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/Statement"
+      },
+      "title": "Evidence",
+      "type": "array"
+    },
+    "tests": {
+      "items": {
+        "$ref": "#/$defs/Test"
+      },
+      "title": "Tests",
+      "type": "array"
+    },
+    "review": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Review"
+      },
+      "title": "Review",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "citation",
+    "hi_knowledge",
+    "hypothesis",
+    "operationalization",
+    "context",
+    "evidence",
+    "tests"
+  ],
+  "title": "Paper",
+  "type": "object"
+}
