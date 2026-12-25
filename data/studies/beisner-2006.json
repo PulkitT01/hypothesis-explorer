@@ -1,0 +1,522 @@
+{
+  "id": "beisner-2006",
+  "citation": {
+    "authors": [
+      "Beisner BE",
+      "Hovius J",
+      "Hayward A",
+      "Kolasa J",
+      "Romanuk TN"
+    ],
+    "year": 2006,
+    "title": "Environmental productivity and biodiversity effects on invertebrate community invasibility",
+    "journal": "Biological Invasions",
+    "volume": 8,
+    "issue": 4,
+    "first_page": 655,
+    "last_page": 664,
+    "doi": "10.1007/s10530-005-2061-8"
+  },
+  "hi_knowledge": [
+    {
+      "measure": "Establishment success",
+      "label": "supported"
+    },
+    {
+      "measure": "Abundance of exotic species",
+      "label": "supported"
+    }
+  ],
+  "hypothesis": [
+    {
+      "id": "Beisner-H1",
+      "field": "Core claim",
+      "text": "The more species a community has, the harder it is for a newcomer to invade.",
+      "note": "The same sentence adds that more nutrients make invasion easier (Beisner-H7).",
+      "source": {
+        "page": 657,
+        "where": "p. 657, Introduction, paragraph 6",
+        "phrase": "pools. We hypothesize that the invasibility of"
+      }
+    },
+    {
+      "id": "Beisner-H2",
+      "field": "Mechanism",
+      "text": "Competition: the more species a community has, the stronger the competition for resources. So fewer types of resources are left unused for new species.",
+      "source": {
+        "page": 656,
+        "where": "p. 656, Introduction, paragraph 3",
+        "phrase": "absence of new niche construction, competition"
+      }
+    },
+    {
+      "id": "Beisner-H3",
+      "field": "Who invades",
+      "text": "*Potamocypris* sp., an ostracod (a small crustacean). The paper calls it the invader, and also a native species.",
+      "note": "So \"invader\" means newcomer here, not exotic species. The Excel still counts it under exotic species.",
+      "source": {
+        "page": 658,
+        "where": "p. 658, Materials and methods, paragraph 4 (starts on p. 657)",
+        "phrase": "sp., a native ostracod, were added to each rock"
+      }
+    },
+    {
+      "id": "Beisner-H4",
+      "field": "Who resists",
+      "text": "The resident community: up to seven small crustacean species from rock pools, which the authors describe as herbivores.",
+      "source": {
+        "page": 655,
+        "where": "p. 655, Abstract",
+        "phrase": "the invasion resistance of herbivorous meiofauna"
+      }
+    },
+    {
+      "id": "Beisner-H5",
+      "field": "Expected pattern",
+      "text": "Resident species richness has a negative effect on invasion success. More nutrients should weaken this effect.",
+      "source": {
+        "page": 657,
+        "where": "p. 657, Introduction, paragraph 5 (starts on p. 656)",
+        "phrase": "expect that an increase in native richness should"
+      }
+    },
+    {
+      "id": "Beisner-H6",
+      "field": "Second version",
+      "text": "Resistance may come from one strong competitor that rich communities are more likely to include. The authors call this a sampling effect.",
+      "note": "The authors use this to explain their results. It isn't part of the hypothesis on p. 657.",
+      "source": {
+        "page": 661,
+        "where": "p. 661, Discussion, paragraph 3, and Abstract on p. 655",
+        "phrase": "chance of including a competitive dominant when"
+      }
+    },
+    {
+      "id": "Beisner-H7",
+      "field": "Side hypothesis",
+      "text": "More nutrients mean more resources for newcomers, so invasion gets easier.",
+      "note": "This is about the environment. It isn't biotic resistance itself.",
+      "source": {
+        "page": 657,
+        "where": "p. 657, Introduction, paragraph 5 (starts on p. 656)",
+        "phrase": "increased total resource availability could reduce"
+      }
+    }
+  ],
+  "operationalization": [
+    {
+      "id": "Beisner-M1",
+      "field": "Design",
+      "text": "Experiment. The researchers set the number of species and the nutrient level: 12 combinations with 10 pools each.",
+      "note": "Unlike a survey, this can show cause and effect.",
+      "source": {
+        "page": 657,
+        "where": "p. 657, Materials and methods, paragraph 3",
+        "phrase": "microcosms for each combination of treatments"
+      }
+    },
+    {
+      "id": "Beisner-M2",
+      "field": "Pool",
+      "text": "A 750 ml plastic container used as an artificial rock pool. It held 500 ml of water: filtered water from natural rock pools mixed with non-chlorinated tap water (1:3).",
+      "source": {
+        "page": 657,
+        "where": "p. 657, Materials and methods, paragraph 1",
+        "phrase": "750 ml plastic containers to act as"
+      }
+    },
+    {
+      "id": "Beisner-M3",
+      "field": "Richness levels",
+      "text": "2, 4, 6 or 7 resident species at the start. All pools of a level got the same species.",
+      "note": "So the number of species can't be told apart from which species they are.",
+      "source": {
+        "page": 658,
+        "where": "p. 658, Table 1",
+        "phrase": "Initial inoculation densities for each richness"
+      }
+    },
+    {
+      "id": "Beisner-M4",
+      "field": "Invasion",
+      "text": "3 invaders added to every pool on day 16. All animals counted 42 days after the start.",
+      "note": "The discussion says 46 days (p. 662).",
+      "source": {
+        "page": 658,
+        "where": "p. 658, Materials and methods, paragraph 4 (starts on p. 657)",
+        "phrase": "richness on colonization resistance. Forty-two"
+      }
+    },
+    {
+      "id": "Beisner-M5",
+      "field": "D-value",
+      "text": "A species' observed proportion minus the threshold proportion, which is its share if all species in the pool were equally common. With 2 resident species plus the invader the threshold is 0.33 (1 of 3 species). With 7 plus the invader it's 0.125 (1 of 8).",
+      "note": "Above zero means dominant, below zero subdominant, and zero an equal share.",
+      "source": {
+        "page": 658,
+        "where": "p. 658, Materials and methods, paragraph 6",
+        "phrase": "the D-value) between the observed proportion"
+      }
+    }
+  ],
+  "context": [
+    {
+      "id": "Beisner-X1",
+      "field": "Place",
+      "text": "Outdoors at a marine laboratory on the north coast of Jamaica.",
+      "source": {
+        "page": 657,
+        "where": "p. 657, Materials and methods, paragraphs 1 and 4",
+        "phrase": "pools. This site on the north coast of Jamaica"
+      }
+    },
+    {
+      "id": "Beisner-X2",
+      "field": "Time",
+      "text": "December 2002 to February 2003.",
+      "source": {
+        "page": 657,
+        "where": "p. 657, Materials and methods, paragraph 1",
+        "phrase": "The experiment was conducted in December 2002"
+      }
+    },
+    {
+      "id": "Beisner-X3",
+      "field": "Species",
+      "text": "Seven resident species: 3 Cladocera, 2 Ostracoda and 2 Copepoda. They were chosen by how frequent they are in natural rock pools and how often they occur together, as far as they were available.",
+      "source": {
+        "page": 657,
+        "where": "p. 657, Materials and methods, paragraph 3, and Table 1 on p. 658",
+        "phrase": "frequency and high degrees of co-occurrence, but"
+      }
+    },
+    {
+      "id": "Beisner-X4",
+      "field": "Key condition: nutrients",
+      "text": "Three levels of phosphorus and nitrogen: as in natural pools, 10 times and 100 times as much. 100 times is outside the natural range.",
+      "source": {
+        "page": 657,
+        "where": "p. 657, Materials and methods, paragraph 2",
+        "phrase": "the natural range of nutrients and was used to"
+      }
+    },
+    {
+      "id": "Beisner-X5",
+      "field": "Key condition: one dominant species",
+      "text": "*Alona davidii* (Cladocera) was added on purpose only to pools with 6 and 7 species. At the end it was also found in 40% to 70% of the pools with 2 species and in 20% to 60% of those with 4 (Table 2).",
+      "note": "The paper doesn't explain how it got in. It calls its presence with 4 species inadvertent (p. 662). Those pools then had one species more than planned.",
+      "source": {
+        "page": 661,
+        "where": "p. 661, Discussion, paragraph 4, and Table 2 on p. 662",
+        "phrase": "was able to invade all treatments, albeit to a"
+      }
+    },
+    {
+      "id": "Beisner-X6",
+      "field": "Key condition: no predators",
+      "text": "The pools were covered with a fine mesh to keep out predators and unwanted species.",
+      "note": "The residents are herbivores, so resistance here means competition, not predation.",
+      "source": {
+        "page": 657,
+        "where": "p. 657, Materials and methods, paragraph 4",
+        "phrase": "mesh to prevent predation"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "Beisner-E1",
+      "field": "Authors' conclusion",
+      "text": "Communities with more species resist both establishment and dominance better, mainly because of *Alona*. Nutrients help the invader to establish but not to dominate.",
+      "note": "Test 3 doesn't show the part about dominance. The Excel labels both of its measures (establishment and abundance) Supported.",
+      "source": {
+        "page": 662,
+        "where": "p. 662, Discussion, paragraph 8",
+        "phrase": "communities are more resistant to successful"
+      }
+    }
+  ],
+  "tests": [
+    {
+      "id": "Beisner-T1",
+      "hypothesis": {
+        "version": "More resident species, fewer pools invaded.",
+        "invaders": "*Potamocypris* sp.",
+        "invader_origin": "native",
+        "resisters": "resident Cladocera, Ostracoda and Copepoda",
+        "resister_origin": "native",
+        "comes_from": "number of species",
+        "works_by": "competition"
+      },
+      "operationalization": {
+        "native_side": "Species richness: number of resident species at the start (2, 4, 6 or 7)",
+        "invader_side": "Proportion of pools successfully invaded, out of 10 for each combination",
+        "method": "120 pools, 10 for each of 12 combinations of richness and nutrients. One-way ANOVA across richness levels.",
+        "success": "proportion of pools invaded",
+        "scale": "container",
+        "design": "experiment",
+        "source": {
+          "page": 658,
+          "where": "p. 658, Materials and methods, paragraph 5",
+          "phrase": "a single measure of proportion of replicates. As"
+        }
+      },
+      "evidence": {
+        "result": "The proportion of pools successfully invaded declines significantly with species richness (P = 0.0091).",
+        "statistics": [
+          {
+            "about": "species richness",
+            "p": "= 0.0091"
+          }
+        ],
+        "verdict": "supported",
+        "uncertainty": [
+          {
+            "by": "ours",
+            "text": "the paper doesn't say when a pool counts as successfully invaded. The caption of Fig. 2 says dominance, but the axis shows the proportion of replicates invaded."
+          }
+        ],
+        "source": {
+          "page": 659,
+          "where": "p. 659, Results, paragraph 2, and Fig. 2b",
+          "phrase": "The mean proportion of microcosms successfully"
+        }
+      }
+    },
+    {
+      "id": "Beisner-T2",
+      "hypothesis": {
+        "version": "More resident species, lower invader density.",
+        "invaders": "*Potamocypris* sp.",
+        "invader_origin": "native",
+        "resisters": "resident Cladocera, Ostracoda and Copepoda",
+        "resister_origin": "native",
+        "comes_from": "number of species",
+        "works_by": "competition"
+      },
+      "operationalization": {
+        "native_side": "Species richness: number of resident species at the start (2, 4, 6 or 7)",
+        "invader_side": "Invader density at the end (number per 500 ml, log scale)",
+        "method": "120 pools. Factorial ANOVA (richness and nutrients) with a Tukey test.",
+        "success": "invader density",
+        "scale": "container",
+        "design": "experiment",
+        "source": {
+          "page": 658,
+          "where": "p. 658, Materials and methods, paragraph 5",
+          "phrase": "factorial ANOVA with an a posteriori Tukey"
+        }
+      },
+      "evidence": {
+        "result": "Species richness has a significant effect on invader density (P = 0.0141). Density is higher with 2 resident species than with 6. With 4 or 7 species it doesn't differ significantly from either.",
+        "statistics": [
+          {
+            "about": "species richness",
+            "p": "= 0.0141"
+          }
+        ],
+        "verdict": "undecided",
+        "uncertainty": [
+          {
+            "by": "decision",
+            "text": "Undecided. Only the pools with 2 and 6 species differ, and the authors call the relationship complex (p. 659)."
+          },
+          {
+            "by": "authors",
+            "text": "the decline was disrupted by larger invader numbers in the richest pools. There may be a threshold, with only the pools with 2 species easier to invade (p. 661)."
+          },
+          {
+            "by": "ours",
+            "text": "the Excel labels this Supported."
+          }
+        ],
+        "source": {
+          "page": 659,
+          "where": "p. 659, Results, paragraph 1, and Fig. 1b",
+          "phrase": "0.0141) but the relationship was"
+        }
+      }
+    },
+    {
+      "id": "Beisner-T3",
+      "hypothesis": {
+        "version": "More resident species, a less dominant invader.",
+        "invaders": "*Potamocypris* sp.",
+        "invader_origin": "native",
+        "resisters": "resident Cladocera, Ostracoda and Copepoda",
+        "resister_origin": "native",
+        "comes_from": "number of species",
+        "works_by": "competition"
+      },
+      "operationalization": {
+        "native_side": "Species richness: number of resident species at the start (2, 4, 6 or 7)",
+        "invader_side": "D-value of the invader: its observed proportion minus the threshold proportion (see Beisner-M5)",
+        "method": "120 pools. ANOVA across richness levels.",
+        "success": "invader dominance",
+        "scale": "container",
+        "design": "experiment",
+        "source": {
+          "page": 658,
+          "where": "p. 658, Materials and methods, paragraph 6",
+          "phrase": "compared the D-values across richness"
+        }
+      },
+      "evidence": {
+        "result": "Species richness has no effect on the invader's D-value. It is below zero at every richness level (mean −0.087), so the invader is subdominant.",
+        "statistics": [],
+        "verdict": "questioned",
+        "uncertainty": [
+          {
+            "by": "ours",
+            "text": "the D-value already allows for the number of species, because the threshold gets smaller as species are added (p. 658). The conclusion says that species-rich pools are more resistant to invader dominance (p. 662), but this test doesn't show it."
+          }
+        ],
+        "source": {
+          "page": 659,
+          "where": "p. 659, Results, paragraph 3, and Fig. 3 on p. 660",
+          "phrase": "of richness treatment on D-values, which"
+        }
+      }
+    },
+    {
+      "id": "Beisner-T4",
+      "hypothesis": {
+        "version": "One strong competitor keeps the invader down, not the number of species.",
+        "invaders": "*Potamocypris* sp.",
+        "invader_origin": "native",
+        "resisters": "resident Cladocera, Ostracoda and Copepoda",
+        "resister_origin": "native",
+        "comes_from": "one strong species",
+        "works_by": "competition"
+      },
+      "operationalization": {
+        "native_side": "Dominance of *Alona davidii*, a species of Cladocera (its D-value)",
+        "invader_side": "How successful the invader is in pools dominated by *Alona*",
+        "method": "120 pools. ANOVA of *Alona*'s D-value across richness levels, and a correspondence analysis of the final densities of all species.",
+        "success": "invader density",
+        "scale": "container",
+        "design": "experiment",
+        "source": {
+          "page": 658,
+          "where": "p. 658, Materials and methods, paragraph 5",
+          "phrase": "using a correspondence analysis on"
+        }
+      },
+      "evidence": {
+        "result": "*Alona*'s D-value increases with species richness (P < 0.0001). The pools it dominates are not the ones where the invader and most other species are successful (negative correlation in the correspondence analysis).",
+        "statistics": [
+          {
+            "about": "species richness and the D-value of Alona",
+            "p": "< 0.0001"
+          }
+        ],
+        "verdict": "neutral",
+        "uncertainty": [
+          {
+            "by": "decision",
+            "text": "Neutral. Here resistance comes from one species, not from the number of species. Follows from Capers-T6."
+          },
+          {
+            "by": "authors",
+            "text": "*Alona* was added on purpose only with 6 and 7 species, but also turned up in other pools, for example with 4 species (p. 660 and Table 2)."
+          },
+          {
+            "by": "ours",
+            "text": "no P value is given for the link between *Alona* and the invader. All pools with 6 and 7 species had *Alona* (Table 2), so its effect is hard to tell apart from richness."
+          }
+        ],
+        "source": {
+          "page": 660,
+          "where": "p. 660, Results, paragraph 3 (starts on p. 659), Fig. 3 and Fig. 4",
+          "phrase": "showed a negative correlation between the"
+        }
+      }
+    },
+    {
+      "id": "Beisner-T5",
+      "hypothesis": {
+        "version": "Not a test of resistance: do more nutrients make pools easier to invade?"
+      },
+      "operationalization": {
+        "native_side": "Nutrient level instead of species: ambient, 10 times or 100 times ambient",
+        "invader_side": "Proportion of pools invaded, invader density and the invader's relative abundance",
+        "method": "120 pools, 40 per nutrient level. One ANOVA for each measure.",
+        "scale": "container",
+        "design": "experiment",
+        "source": {
+          "page": 657,
+          "where": "p. 657, Materials and methods, paragraph 2",
+          "phrase": "each of three nutrient treatments: ambient"
+        }
+      },
+      "evidence": {
+        "result": "The proportion of pools invaded increases with nutrients (P = 0.00173). Invader density is higher at 100 times ambient than at the two lower levels (P = 0.0107). Nutrients have no significant effect on the invader's relative abundance.",
+        "statistics": [
+          {
+            "about": "nutrients and proportion invaded",
+            "p": "= 0.00173"
+          },
+          {
+            "about": "nutrients and invader density",
+            "p": "= 0.0107"
+          }
+        ],
+        "verdict": "neutral",
+        "uncertainty": [
+          {
+            "by": "ours",
+            "text": "this tests the side hypothesis (Beisner-H7) and mostly supports it. For relative abundance, the text prints \"all Ps < 0.05\" although it reports no significant effect, so it probably means > 0.05."
+          }
+        ],
+        "source": {
+          "page": 659,
+          "where": "p. 659, Results, paragraphs 1 and 2, Fig. 1a and Fig. 2a",
+          "phrase": "Invader density increased with nutrient input"
+        }
+      }
+    },
+    {
+      "id": "Beisner-T6",
+      "hypothesis": {
+        "version": "Not a test of resistance itself: do more nutrients weaken the effect of richness?"
+      },
+      "operationalization": {
+        "native_side": "Species richness combined with nutrient level",
+        "invader_side": "Invader density at the end (number per 500 ml, log scale)",
+        "method": "120 pools. Interaction between nutrients and richness in the ANOVA of test 2.",
+        "scale": "container",
+        "design": "experiment",
+        "source": {
+          "page": 658,
+          "where": "p. 658, Materials and methods, paragraph 5",
+          "phrase": "factorial ANOVA with an a posteriori Tukey"
+        }
+      },
+      "evidence": {
+        "result": "No significant interaction between nutrients and richness (P = 0.11).",
+        "statistics": [
+          {
+            "about": "interaction of nutrients and richness",
+            "p": "= 0.11"
+          }
+        ],
+        "verdict": "neutral",
+        "uncertainty": [
+          {
+            "by": "authors",
+            "text": "an interaction can't be tested for the proportion of pools invaded, because there's only one value per combination (p. 658)."
+          },
+          {
+            "by": "ours",
+            "text": "the introduction expects nutrients to counteract richness (Beisner-H5). This test gives no evidence for it."
+          }
+        ],
+        "source": {
+          "page": 659,
+          "where": "p. 659, Results, paragraph 1",
+          "phrase": "nutrients and richness"
+        }
+      }
+    }
+  ]
+}
