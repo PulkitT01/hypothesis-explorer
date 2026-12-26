@@ -1,0 +1,625 @@
+{
+  "id": "yamanishi-2012",
+  "citation": {
+    "authors": [
+      "Yamanishi Y",
+      "Yoshida K",
+      "Fujimori N",
+      "Yusa Y"
+    ],
+    "year": 2012,
+    "title": "Predator-driven biotic resistance and propagule pressure regulate the invasive apple snail *Pomacea canaliculata* in Japan",
+    "journal": "Biological Invasions",
+    "volume": 14,
+    "issue": 7,
+    "first_page": 1343,
+    "last_page": 1352,
+    "doi": "10.1007/s10530-011-0158-9"
+  },
+  "hi_knowledge": [
+    {
+      "measure": "Abundance of exotic species",
+      "label": "supported"
+    }
+  ],
+  "hypothesis": [
+    {
+      "id": "Yamanishi-H1",
+      "field": "Core claim",
+      "text": "Introduced organisms face competition, predation and parasitism. How intense these are depends on local species richness, so species richness is seen as a factor that prevents invasions.",
+      "source": {
+        "page": 1343,
+        "where": "p. 1343, Introduction, paragraph 1",
+        "phrase": "important factor that prevents biological invasions (the"
+      }
+    },
+    {
+      "id": "Yamanishi-H2",
+      "field": "Mechanism",
+      "text": "The paper focuses on predation. It says that most studies look at competition, and that the role of predator communities isn't well understood.",
+      "source": {
+        "page": 1344,
+        "where": "p. 1344, Introduction, paragraph 1 (starts on p. 1343)",
+        "phrase": "the studies normally focus on the role of competition"
+      }
+    },
+    {
+      "id": "Yamanishi-H3",
+      "field": "Who invades",
+      "text": "The apple snail *Pomacea canaliculata* from South America, introduced to Japan as food in the early 1980s.",
+      "source": {
+        "page": 1344,
+        "where": "p. 1344, Introduction, paragraph 4",
+        "phrase": "the early 1980s as a food item and soon escaped and"
+      }
+    },
+    {
+      "id": "Yamanishi-H4",
+      "field": "Who resists",
+      "text": "The local animals. The survey counts all animals of 4 cm or more: native and introduced, predators and non-predators.",
+      "note": "Introduced species count as resisters too. One of them, the crayfish, is behind the result of test 6.",
+      "source": {
+        "page": 1346,
+        "where": "p. 1346, Collection of snails and other animals, paragraph 3 (starts on p. 1345)",
+        "phrase": "predators. All animals 4 cm or larger in total length"
+      }
+    },
+    {
+      "id": "Yamanishi-H5",
+      "field": "Expected pattern",
+      "text": "Species richness and snail abundance are negatively related. More tethered snails die where there are more predators.",
+      "source": {
+        "page": 1345,
+        "where": "p. 1345, Introduction, paragraph 5 (starts on p. 1344)",
+        "phrase": "mortality of the tethered snails should increase with"
+      }
+    },
+    {
+      "id": "Yamanishi-H6",
+      "field": "Second version",
+      "text": "Predators regulate the snail populations, rather than non-predators, which are mostly competitors.",
+      "note": "This narrows the hypothesis from all species to one group.",
+      "source": {
+        "page": 1349,
+        "where": "p. 1349, Discussion, paragraph 3",
+        "phrase": "Three lines of evidence suggest that predators,"
+      }
+    },
+    {
+      "id": "Yamanishi-H7",
+      "field": "Side hypothesis",
+      "text": "Propagule pressure, meaning how many individuals arrive or how often, is also a key factor for invasion success.",
+      "note": "This is about arrivals. It isn't biotic resistance itself.",
+      "source": {
+        "page": 1344,
+        "where": "p. 1344, Introduction, paragraph 2",
+        "phrase": "called propagule pressure) (Lockwood et al. 2005;"
+      }
+    },
+    {
+      "id": "Yamanishi-H8",
+      "field": "What resistance does",
+      "text": "Resistance isn't all or nothing. Its intensity can vary from place to place and over time, which influences how likely an invasion is to succeed.",
+      "note": "Here invasion success is measured as snail abundance, not as whether the snail is there at all.",
+      "source": {
+        "page": 1344,
+        "where": "p. 1344, Introduction, paragraph 2",
+        "phrase": "resistance is not such a dichotomous characteristic of a"
+      }
+    }
+  ],
+  "operationalization": [
+    {
+      "id": "Yamanishi-M1",
+      "field": "Design",
+      "text": "Field survey of 31 sites, plus a one-day tethering experiment at the same sites.",
+      "note": "The paper doesn't mention any manipulation of the other animals, so we read both parts as showing links, not causes.",
+      "source": {
+        "page": 1345,
+        "where": "p. 1345, Introduction, paragraph 5 (starts on p. 1344)",
+        "phrase": "Two sets of observations were made"
+      }
+    },
+    {
+      "id": "Yamanishi-M2",
+      "field": "Counting species",
+      "text": "At every site: a hand net for 10 minutes, repeated by another person on a different day, and six baited traps for one day.",
+      "source": {
+        "page": 1345,
+        "where": "p. 1345, Collection of snails and other animals, paragraph 3",
+        "phrase": "and traps were used at all sites in a standardized"
+      }
+    },
+    {
+      "id": "Yamanishi-M3",
+      "field": "Counting snails",
+      "text": "Snails of 5 mm or more were collected for 10 minutes at each site. Snails in the nearest rice field upstream were also collected for 10 minutes.",
+      "source": {
+        "page": 1346,
+        "where": "p. 1346, Collection of snails and other animals, paragraphs 3 and 4",
+        "phrase": "that were 5 mm or larger in shell height for 10 min at"
+      }
+    },
+    {
+      "id": "Yamanishi-M4",
+      "field": "Tethering experiment",
+      "text": "26 living snails glued to two sheets on the bottom at each site. Snails lost after one day were considered eaten, and their number is the predation pressure.",
+      "note": "Control sheets inside closed traps at three sites lost no snails.",
+      "source": {
+        "page": 1346,
+        "where": "p. 1346, Tethering experiment, paragraph 1",
+        "phrase": "bottom substrate at each site and retrieved after"
+      }
+    },
+    {
+      "id": "Yamanishi-M5",
+      "field": "What counts as a predator",
+      "text": "Animals already known to prey on the snail, plus those that ate it in the authors' own test in a container.",
+      "source": {
+        "page": 1346,
+        "where": "p. 1346, Data and statistical analyses, paragraph 1",
+        "phrase": "Animals that were previously known to prey on"
+      }
+    }
+  ],
+  "context": [
+    {
+      "id": "Yamanishi-X1",
+      "field": "Place",
+      "text": "31 sites in small rivers and canals of the Yamatogawa River basin in western Japan, an urban river with highly polluted water and relatively few species.",
+      "source": {
+        "page": 1345,
+        "where": "p. 1345, Collection of snails and other animals, paragraph 1, and Introduction, paragraph 5 (starts on p. 1344)",
+        "phrase": "We selected 31 study sites in small rivers and"
+      }
+    },
+    {
+      "id": "Yamanishi-X2",
+      "field": "Time",
+      "text": "August and September 2006.",
+      "source": {
+        "page": 1345,
+        "where": "p. 1345, Collection of snails and other animals, paragraph 2",
+        "phrase": "All observations were made in August and"
+      }
+    },
+    {
+      "id": "Yamanishi-X3",
+      "field": "Species",
+      "text": "Animal species per site, with the average in brackets:\n- All: 2 to 12 (5.29)\n- Native: 0 to 9 (3.55). Introduced: 0 to 4 (1.74)\n- Predators: 1 to 5 (2.55). Non-predators: 1 to 7 (2.74)",
+      "source": {
+        "page": 1347,
+        "where": "p. 1347, Factors affecting snail abundance, paragraph 1",
+        "phrase": "species collected (animal richness) ranged from 2 to"
+      }
+    },
+    {
+      "id": "Yamanishi-X4",
+      "field": "Snail abundance",
+      "text": "0 to 631 snails per site, 62.5 on average.",
+      "source": {
+        "page": 1347,
+        "where": "p. 1347, Factors affecting snail abundance, paragraph 1",
+        "phrase": "each site (snail abundance) ranged from 0 to 631"
+      }
+    },
+    {
+      "id": "Yamanishi-X5",
+      "field": "Choice of sites",
+      "text": "Chosen because they were accessible, in areas where the snail occurred, with suitable conditions (current below 50 cm/s, water depth below 55 cm).",
+      "note": "So the study can't show whether resistance keeps the snail out of an area.",
+      "source": {
+        "page": 1345,
+        "where": "p. 1345, Collection of snails and other animals, paragraph 1",
+        "phrase": "on accessibility, in areas where P. canaliculata"
+      }
+    },
+    {
+      "id": "Yamanishi-X6",
+      "field": "Key condition: arrivals from rice fields",
+      "text": "Most Japanese rice fields have few predators of the snail. So snails can multiply there, and many move into canals.",
+      "note": "An argument from earlier studies, not something this paper measured.",
+      "source": {
+        "page": 1349,
+        "where": "p. 1349, Discussion, paragraph 2",
+        "phrase": "snails can multiply there (Yoshida et al. 2009) and"
+      }
+    },
+    {
+      "id": "Yamanishi-X7",
+      "field": "Key condition: scale",
+      "text": "All sites lie in one river basin. The authors say that studying areas with uniform conditions may avoid the misleading positive links found in large surveys.",
+      "source": {
+        "page": 1344,
+        "where": "p. 1344, Introduction, paragraph 3",
+        "phrase": "resistance is studied in areas with rather uniform"
+      }
+    },
+    {
+      "id": "Yamanishi-X8",
+      "field": "Key condition: introduced crayfish",
+      "text": "The crayfish *Procambarus clarkii* accounted for 59% of all individual predators collected. It's an invasive species from North America.",
+      "note": "So the most common predator is itself an invader.",
+      "source": {
+        "page": 1350,
+        "where": "p. 1350, Discussion, paragraph 5",
+        "phrase": "accounted for 59% of all individual"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "Yamanishi-E1",
+      "field": "Authors' conclusion",
+      "text": "The intensity of biotic resistance regulates the abundance of the apple snail. Both native and introduced predators are important, and resistance interacts with propagule pressure from rice fields.",
+      "note": "The two parts point to different animals: native predator species in the survey, the introduced crayfish in the tethering experiment. The Excel labels the whole paper Supported.",
+      "source": {
+        "page": 1350,
+        "where": "p. 1350, Discussion, paragraph 7",
+        "phrase": "In conclusion, we have demonstrated that the"
+      }
+    }
+  ],
+  "tests": [
+    {
+      "id": "Yamanishi-T1",
+      "hypothesis": {
+        "version": "More animal species at a site, lower snail abundance.",
+        "invaders": "*Pomacea canaliculata*",
+        "invader_origin": "introduced",
+        "resisters": "all local animals",
+        "resister_origin": "native and introduced",
+        "comes_from": "number of species",
+        "works_by": "predation"
+      },
+      "operationalization": {
+        "native_side": "Animal richness: number of animal species collected at the site, native and introduced",
+        "invader_side": "Snail abundance at the site (ln-transformed), the paper's measure of invasion success",
+        "method": "28 sites with rice-field data. Model selection by the lowest AICc, starting from river, environmental factors, snail abundance in the nearest rice field, and animal richness and abundance.",
+        "success": "invader abundance",
+        "scale": "site",
+        "design": "survey",
+        "source": {
+          "page": 1346,
+          "where": "p. 1346, Data and statistical analyses, paragraph 2",
+          "phrase": "model. In the case of snail abundance, the initial"
+        }
+      },
+      "evidence": {
+        "result": "Animal richness is negatively correlated with snail abundance (F = 18.00, P < 0.001). Snail abundance in the rice field is also in the model.",
+        "statistics": [
+          {
+            "about": "animal richness",
+            "name": "F",
+            "value": 18.0,
+            "p": "< 0.001"
+          }
+        ],
+        "verdict": "supported",
+        "uncertainty": [
+          {
+            "by": "authors",
+            "text": "the result \"suggests\" that biotic resistance affects snail abundance (p. 1349). The conclusion says \"demonstrated\" (p. 1350)."
+          },
+          {
+            "by": "ours",
+            "text": "it's a correlation from a survey (Yamanishi-M1), so \"suggests\" fits better. The Excel codes this paper as number of native species, which is what test 2 uses."
+          }
+        ],
+        "source": {
+          "page": 1347,
+          "where": "p. 1347, Factors affecting snail abundance, paragraph 2, and Fig. 2b on p. 1348",
+          "phrase": "richness were selected as independent variables"
+        }
+      }
+    },
+    {
+      "id": "Yamanishi-T2",
+      "hypothesis": {
+        "version": "More native species at a site, lower snail abundance.",
+        "invaders": "*Pomacea canaliculata*",
+        "invader_origin": "introduced",
+        "resisters": "native animals",
+        "resister_origin": "native",
+        "comes_from": "number of species",
+        "works_by": "predation"
+      },
+      "operationalization": {
+        "native_side": "Native species richness, with introduced species entered separately",
+        "invader_side": "Snail abundance at the site (ln-transformed), the paper's measure of invasion success",
+        "method": "Same 28 sites and method as test 1.",
+        "success": "invader abundance",
+        "scale": "site",
+        "design": "survey",
+        "source": {
+          "page": 1346,
+          "where": "p. 1346, Data and statistical analyses, paragraph 2",
+          "phrase": "separately for native/introduced species and predators/"
+        }
+      },
+      "evidence": {
+        "result": "Native species richness is a significant variable in the best-fit model (F = 15.06, P < 0.001), with a negative link in Fig. 2c. The number of introduced species wasn't selected.",
+        "statistics": [
+          {
+            "about": "native species richness",
+            "name": "F",
+            "value": 15.06,
+            "p": "< 0.001"
+          }
+        ],
+        "verdict": "supported",
+        "uncertainty": [
+          {
+            "by": "authors",
+            "text": "the link comes from native rather than introduced predators (p. 1349). Still, the conclusion calls both important (p. 1350)."
+          },
+          {
+            "by": "ours",
+            "text": "this test matches how the Excel codes the paper: number of native species."
+          }
+        ],
+        "source": {
+          "page": 1347,
+          "where": "p. 1347, Factors affecting snail abundance, paragraph 2, and Fig. 2c and 2d on p. 1348",
+          "phrase": "and introduced species were included as explanatory"
+        }
+      }
+    },
+    {
+      "id": "Yamanishi-T3",
+      "hypothesis": {
+        "version": "Predators, not competitors, keep snail abundance down: more predator species, fewer snails.",
+        "invaders": "*Pomacea canaliculata*",
+        "invader_origin": "introduced",
+        "resisters": "predators",
+        "resister_origin": "native and introduced",
+        "comes_from": "number of species",
+        "works_by": "predation"
+      },
+      "operationalization": {
+        "native_side": "Predator richness, with non-predator richness entered separately",
+        "invader_side": "Snail abundance at the site (ln-transformed), the paper's measure of invasion success",
+        "method": "Same 28 sites and method as test 1. Then predators and non-predators were also split into native and introduced.",
+        "success": "invader abundance",
+        "scale": "site",
+        "design": "survey",
+        "source": {
+          "page": 1346,
+          "where": "p. 1346, Data and statistical analyses, paragraph 2",
+          "phrase": "separately for native/introduced species and predators/"
+        }
+      },
+      "evidence": {
+        "result": "Predator richness is a significant variable in the best-fit model (F = 14.23, P < 0.001), with a negative link in Fig. 2e. Non-predator richness wasn't selected. Of the four groups in the finer split, only native predators have a significant effect (F = 16.96, P < 0.001).",
+        "statistics": [
+          {
+            "about": "predator richness",
+            "name": "F",
+            "value": 14.23,
+            "p": "< 0.001"
+          },
+          {
+            "about": "native predator richness",
+            "name": "F",
+            "value": 16.96,
+            "p": "< 0.001"
+          }
+        ],
+        "verdict": "supported",
+        "uncertainty": [
+          {
+            "by": "ours",
+            "text": "the model with all animal species has a slightly lower AICc (56.83) than the one with predators (59.40), and lower is better. So the paper's numbers don't clearly show that predators matter more than animal richness as a whole."
+          }
+        ],
+        "source": {
+          "page": 1347,
+          "where": "p. 1347, Factors affecting snail abundance, paragraph 2, and Fig. 2e and 2f on p. 1348",
+          "phrase": "and included as initial independent variables, predator"
+        }
+      }
+    },
+    {
+      "id": "Yamanishi-T4",
+      "hypothesis": {
+        "version": "More individual animals at a site, lower snail abundance.",
+        "invaders": "*Pomacea canaliculata*",
+        "invader_origin": "introduced",
+        "resisters": "all local animals",
+        "resister_origin": "native and introduced",
+        "comes_from": "number of individuals",
+        "works_by": "predation"
+      },
+      "operationalization": {
+        "native_side": "Number of individual animals at the site. Then crayfish and other predators entered separately",
+        "invader_side": "Snail abundance at the site (ln-transformed), the paper's measure of invasion success",
+        "method": "Same 28 sites and method as test 1, with individuals counted instead of species.",
+        "success": "invader abundance",
+        "scale": "site",
+        "design": "survey",
+        "source": {
+          "page": 1346,
+          "where": "p. 1346, Data and statistical analyses, paragraph 2",
+          "phrase": "number of individuals of all species combined)"
+        }
+      },
+      "evidence": {
+        "result": "The number of individual animals wasn't selected in the best-fit model. Entered separately, the number of crayfish is positively correlated with snail abundance (F = 5.51, P = 0.03). The number of other predators is negatively correlated, but not significantly (F = 3.39, P = 0.08).",
+        "statistics": [
+          {
+            "about": "number of crayfish",
+            "name": "F",
+            "value": 5.51,
+            "p": "= 0.03"
+          },
+          {
+            "about": "number of other predators",
+            "name": "F",
+            "value": 3.39,
+            "p": "= 0.08"
+          }
+        ],
+        "verdict": "neutral",
+        "uncertainty": [
+          {
+            "by": "decision",
+            "text": "Neutral. This counts individual animals, not species. Follows from Capers-T6."
+          },
+          {
+            "by": "authors",
+            "text": "the opposing effects of crayfish and other predators probably hide the link, and crayfish may move to places with many snails (pp. 1349–1350)."
+          }
+        ],
+        "source": {
+          "page": 1347,
+          "where": "p. 1347, Factors affecting snail abundance, paragraph 3",
+          "phrase": "individual animals was not"
+        }
+      }
+    },
+    {
+      "id": "Yamanishi-T5",
+      "hypothesis": {
+        "version": "More predator species at a site, higher predation pressure.",
+        "invaders": "*Pomacea canaliculata*",
+        "invader_origin": "introduced",
+        "resisters": "predators",
+        "resister_origin": "native and introduced",
+        "comes_from": "number of species",
+        "works_by": "predation"
+      },
+      "operationalization": {
+        "native_side": "Number of predator species at the site",
+        "invader_side": "Predation pressure: tethered snails lost in one day, out of 26 per site (ln-transformed)",
+        "method": "31 sites. Model selection as in test 1, starting from river, environmental factors, snail abundance, and animal richness and abundance.",
+        "success": "predation pressure on the invader",
+        "scale": "site",
+        "design": "tethering experiment",
+        "source": {
+          "page": 1346,
+          "where": "p. 1346, Data and statistical analyses, paragraph 2",
+          "phrase": "(predation pressure), a model selection procedure was"
+        }
+      },
+      "evidence": {
+        "result": "The number of predator species wasn't selected as a significant variable.",
+        "statistics": [],
+        "verdict": "questioned",
+        "uncertainty": [
+          {
+            "by": "authors",
+            "text": "predation pressure was measured over one day, so it probably reflects the number of individual predators at that time. Snail abundance reflects long-term predation, which probably depends more on predator richness (p. 1350)."
+          }
+        ],
+        "source": {
+          "page": 1347,
+          "where": "p. 1347, Predation pressure on tethered snails, paragraph 1",
+          "phrase": "at each site was not selected as a"
+        }
+      }
+    },
+    {
+      "id": "Yamanishi-T6",
+      "hypothesis": {
+        "version": "More individual predators at a site, higher predation pressure.",
+        "invaders": "*Pomacea canaliculata*",
+        "invader_origin": "introduced",
+        "resisters": "predators",
+        "resister_origin": "native and introduced",
+        "comes_from": "number of individuals",
+        "works_by": "predation"
+      },
+      "operationalization": {
+        "native_side": "Number of individual predators at the site. Then crayfish and other predators entered separately",
+        "invader_side": "Predation pressure: tethered snails lost in one day, out of 26 per site (ln-transformed)",
+        "method": "Same 31 sites and method as test 5, with individual predators instead of species.",
+        "success": "predation pressure on the invader",
+        "scale": "site",
+        "design": "tethering experiment",
+        "source": {
+          "page": 1346,
+          "where": "p. 1346, Tethering experiment, paragraph 1",
+          "phrase": "snails, we glued 13 living snails randomly onto a"
+        }
+      },
+      "evidence": {
+        "result": "The number of individual predators is positively correlated with predation pressure (F = 8.80, P = 0.006). This is mainly due to the crayfish (F = 9.02, P = 0.006). The number of other predators wasn't selected.",
+        "statistics": [
+          {
+            "about": "number of individual predators",
+            "name": "F",
+            "value": 8.8,
+            "p": "= 0.006"
+          },
+          {
+            "about": "number of crayfish",
+            "name": "F",
+            "value": 9.02,
+            "p": "= 0.006"
+          }
+        ],
+        "verdict": "neutral",
+        "uncertainty": [
+          {
+            "by": "decision",
+            "text": "Neutral. This counts individual predators, not species. The crayfish is itself an introduced species. Follows from Capers-T6."
+          },
+          {
+            "by": "ours",
+            "text": "this measures predation pressure, not snail abundance. The number of crayfish is positively, not negatively, correlated with snail abundance (test 4)."
+          },
+          {
+            "by": "authors",
+            "text": "predation pressure is lower where snail abundance is high, so predators may not be able to control large snail populations (p. 1350)."
+          }
+        ],
+        "source": {
+          "page": 1347,
+          "where": "p. 1347, Predation pressure on tethered snails, paragraph 1 (continues on p. 1348), and Fig. 3b on p. 1349",
+          "phrase": "the number of individual predators had a"
+        }
+      }
+    },
+    {
+      "id": "Yamanishi-T7",
+      "hypothesis": {
+        "version": "Not a test of resistance: does snail abundance rise with propagule pressure from rice fields?"
+      },
+      "operationalization": {
+        "native_side": "Propagule pressure instead of species: snail abundance in the nearest rice field upstream",
+        "invader_side": "Snail abundance at the site (ln-transformed), the paper's measure of invasion success",
+        "method": "28 sites with rice-field data, in the same model as test 1.",
+        "scale": "site",
+        "design": "survey",
+        "source": {
+          "page": 1346,
+          "where": "p. 1346, Collection of snails and other animals, paragraph 4",
+          "phrase": "of snail immigration from"
+        }
+      },
+      "evidence": {
+        "result": "Yes. Snail abundance in the rice field is positively correlated with snail abundance at the site (F = 33.88, P < 0.001). By F value it explains more of the variance than species richness does (p. 1350).",
+        "statistics": [
+          {
+            "about": "snail abundance in the rice field",
+            "name": "F",
+            "value": 33.88,
+            "p": "< 0.001"
+          }
+        ],
+        "verdict": "neutral",
+        "uncertainty": [
+          {
+            "by": "ours",
+            "text": "this tests the side hypothesis (Yamanishi-H7) and supports it. The axis of Fig. 2a says ln and ends at 3, but ln of 631 snails would be about 6.4. So either the label is wrong (log10 would fit), or the site with 631 snails is one of the three left out (p. 1346)."
+          }
+        ],
+        "source": {
+          "page": 1347,
+          "where": "p. 1347, Factors affecting snail abundance, paragraph 2, and Fig. 2a on p. 1348",
+          "phrase": "positively correlated with snail abundance at the study"
+        }
+      }
+    }
+  ]
+}
