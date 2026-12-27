@@ -13,3 +13,22 @@ jobs:
       - uses: astral-sh/setup-uv@v10.4.2
       - run: uv run --locked ruff check scripts tests
       - run: uv run --locked pytest
+
+  # Puts the site on GitHub Pages, but only from main and only after the tests pass.
+  publish:
+    needs: tests
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: mkdir _site && cp -r index.html site data _site
+      - uses: actions/upload-pages-artifact@v5
+      - id: deploy
+        uses: actions/deploy-pages@v5

@@ -9,6 +9,7 @@ __pycache__/
 .DS_Store
 .vscode/
 .idea/
+.claude/launch.json
 
 # Paper PDFs stay on your machine only (copyright)
 papers/

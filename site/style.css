@@ -1,0 +1,206 @@
+/* Bricolage Grotesque, SIL Open Font License, see fonts/OFL.txt. Each file holds all weights. */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("fonts/bricolage-grotesque-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("fonts/bricolage-grotesque-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --ink: #1c1836;
+  --soft: #4d4868;
+  --page: #f3f0fa;
+  --pink: #ff6fa5;
+  --pic: clamp(3.2rem, 5vw, 4.4rem);
+  --gap: clamp(1rem, 2.4vw, 2.2rem);
+  color: var(--ink);
+  background: var(--page);
+  font: 400 1.0625rem/1.45 "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%; /* or iPhones enlarge long texts when held sideways */
+}
+/* Not while the page is loading, so that a reload goes straight back to the old place. */
+@media (prefers-reduced-motion: no-preference) { html:not(:has([aria-busy])) { scroll-behavior: smooth; } }
+
+*, ::before, ::after { box-sizing: border-box; }
+body, h1, h2, h3, p, ul { margin: 0; padding: 0; }
+body { max-width: 92rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 3.5rem) 3rem; }
+h1, h2, h3 { font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; }
+p, li { text-wrap: pretty; overflow-wrap: break-word; }
+ul { list-style: none; }
+button { font: inherit; letter-spacing: inherit; color: inherit; background: none; border: 0; padding: 0; text-align: inherit; cursor: pointer; }
+a { color: inherit; text-decoration: underline 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+::selection { background: var(--pink); color: var(--ink); }
+:is(a, button):focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 6px; }
+
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3.2rem; font-weight: 700; }
+.claim { display: grid; gap: 0.8rem var(--gap); align-items: end; }
+.claim p { max-width: 60ch; }
+h1 { font-size: clamp(1.7rem, 3.05vw, 2.75rem); line-height: 1.06; }
+.loading { padding: 3rem 0; }
+#app { display: flow-root; } /* keeps the map's margin inside, so nothing moves when the rows arrive */
+/* Until the rows are there, the page is about as tall as it will be, so after a reload the browser finds the old place again. */
+@media (scripting: enabled) { #app[aria-busy] { min-height: 9000px; } }
+
+/* What the map and the table share */
+
+.cols { display: grid; gap: 0.6rem var(--gap); }
+.heads.cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.heads > span { display: none; }
+.heads b { display: block; margin-top: 0.4rem; font-weight: 800; }
+.pic { display: block; width: 100%; aspect-ratio: 1; border-radius: 14px; }
+.pic[data-study="beisner-2006"] { background: #ffd45e; }
+.pic[data-study="capers-2007"] { background: #bfe6ef; }
+.pic[data-study="yamanishi-2012"] { background: #2b2550; }
+
+.group { position: relative; border-radius: 16px; padding: 1.5rem clamp(1.1rem, 2vw, 1.75rem) 0.6rem; }
+.group h2 { font-size: clamp(1.45rem, 2.3vw, 2.1rem); }
+.group-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 1rem; padding-bottom: 1rem; }
+/* Meaning is a speech bubble, measurement is a ruler. */
+.meaning { background: var(--ink); color: #fff; }
+.meaning::before { content: ""; position: absolute; top: -0.8rem; left: 2rem; border: solid transparent; border-width: 0 0.4rem 0.85rem 1.3rem; border-bottom-color: var(--ink); }
+.measurement {
+  background:
+    repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 60px) 28px 0 / 100% 17px no-repeat,
+    repeating-linear-gradient(90deg, var(--ink) 0 1.5px, transparent 1.5px 12px) 28px 0 / 100% 9px no-repeat, #fff;
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+
+/* The map. map.mjs draws the lines through the empty <i>s, and .live and .on come from there too. */
+
+.map { position: relative; z-index: 4; --bend: 2.7rem; --track: 0.8rem; }
+.map .heads { position: static; margin-top: 1.4rem; }
+.lines { position: absolute; z-index: 4; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; fill: none; stroke-width: 8; stroke-linecap: round; }
+.lines [data-study="beisner-2006"] { stroke: #df6200; }
+.lines [data-study="capers-2007"] { stroke: #0d9488; }
+.lines [data-study="yamanishi-2012"] { stroke: #8a5df0; }
+
+.zone { --soft: #c9c3e6; margin-top: var(--bend); padding-bottom: var(--bend); }
+.zone.measurement { --soft: #4d4868; margin-top: 1.2rem; }
+.zone h2 { font-size: clamp(1.35rem, 6.4vw, 1.75rem); }
+.zone .group-title { display: block; padding: 0; }
+.zone .group-title p { margin-top: 0.4rem; text-wrap: balance; }
+
+.stop { position: relative; margin-top: var(--bend); }
+.stop > :is(h2, h3) { font-size: 1.2rem; line-height: 1.3; letter-spacing: -0.01em; }
+.stop a { text-decoration: none; }
+.stop a::after { content: ""; position: absolute; z-index: 6; inset: -1rem 0; } /* the whole stop is the link */
+.stop:hover a { text-decoration: underline 2px; text-underline-offset: 0.2em; }
+.stop a:focus-visible { outline: none; }
+.stop a:focus-visible::after { outline: 3px solid currentColor; border-radius: 12px; }
+.last h2 { font-size: clamp(1.45rem, 2.3vw, 2.1rem); scroll-margin-top: 1.5rem; }
+.last p { margin-top: 0.3rem; }
+
+.answer { position: relative; z-index: 5; display: flex; align-items: center; }
+.marks { flex: none; display: flex; justify-content: center; }
+.station { position: relative; display: flex; gap: var(--track); height: 1.35rem; padding: 0 0.675rem; }
+.station i { width: 0; }
+.station::before { content: ""; position: absolute; inset: 0; border: 3px solid var(--ink); border-radius: 99px; background: #fff; }
+.text b { display: block; font-size: 1.25rem; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; }
+.text small { font-size: 1rem; line-height: 1.35; color: var(--soft); }
+.nowrap { white-space: nowrap; }
+.extra .station { height: 1.05rem; padding: 0 0.525rem; }
+.extra .station::before { background: var(--ink); border-color: #fff; }
+.measurement .extra .station::before { background: #fff; border-color: var(--ink); }
+.extra .text b { font-size: 1.0625rem; font-weight: 600; }
+
+.live .text { opacity: 0; transform: translateY(0.5rem); transition: opacity 0.25s, transform 0.25s; }
+.live .station::before { transform: scale(0); transition: transform 0.25s; }
+.live .on .text { opacity: 1; transform: none; transition: opacity 0.4s 0.08s, transform 0.6s 0.08s cubic-bezier(0.16, 1, 0.3, 1); }
+.live .on .station::before { transform: none; transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
+.live .stop:focus-within .text { opacity: 1; transform: none; }
+
+/* The table */
+
+.table { margin-top: 3.4rem; display: grid; gap: 1.4rem; }
+.group.same { padding-block: 0; }
+.row { border-top: 1px solid color-mix(in srgb, currentColor 28%, transparent); scroll-margin-top: 0.5rem; }
+.same .row { border: 0; }
+.line { padding: 0.95rem 0; cursor: pointer; }
+.line h3 { font-size: 1.12rem; line-height: 1.3; letter-spacing: -0.01em; }
+.line h3 button { display: flex; justify-content: space-between; gap: 0.6rem; width: 100%; }
+.line h3 span { display: inline-block; }
+.line:hover h3 span { text-decoration: underline 2px; text-underline-offset: 0.2em; }
+.line h3 svg { flex: none; width: 1.05rem; height: 1.45rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.open .up { visibility: hidden; }
+.cell b { font-weight: 600; }
+.more { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows 0.45s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.45s; }
+.open .more { grid-template-rows: 1fr; visibility: visible; }
+.more > div { overflow: hidden; min-height: 0; }
+.more .cols { padding-bottom: 1.3rem; }
+.reason { font-size: 1.12rem; font-weight: 600; max-width: 72ch; }
+.places { display: grid; gap: 0.5rem; font-size: 0.95rem; line-height: 1.4; }
+@media (prefers-reduced-motion: reduce) { .more { transition: none; } }
+
+/* The papers */
+
+footer { margin-top: 3.5rem; font-size: 0.95rem; }
+footer h2 { font-size: 1.12rem; }
+footer ul { display: grid; gap: 0.5rem; margin: 0.5rem 0; }
+footer li { max-width: 95ch; overflow-wrap: anywhere; }
+
+/* Phones: the lines run down the left side, and the texts stand next to them.
+   In em, so that a large text size in the browser's settings gets this layout too. 56.25em are 900 px at the normal size. */
+@media (width < 56.25em) {
+  .map { --lane-width: 1.65rem; }
+  .map .heads { text-align: center; }
+  .map .heads .pic { width: 4.4rem; margin-inline: auto; }
+  .heads b { word-spacing: 100vw; } /* the year on its own line, for all three */
+  .zone, .map > .stop { padding-inline: 1rem; }
+  .zone.meaning::before { left: calc(3 * var(--lane-width) + 2.4rem); }
+  .stop > :is(h2, h3, div), .zone .group-title { margin-left: calc(3 * var(--lane-width) + 0.7rem); }
+  .split { display: grid; gap: 0.8rem; margin-top: 0.6rem; }
+  .split.extra { margin-top: 2.2rem; }
+  .marks { width: var(--lane-width); margin: 0 calc((2 - var(--lane)) * var(--lane-width) + 0.7rem) 0 calc(var(--lane) * var(--lane-width)); }
+  .cell + .cell { margin-top: 0.2rem; }
+}
+
+/* Wider windows: one column for the names, and one per study. */
+@media (width >= 56.25em) {
+  .claim { grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr); }
+  .cols, .heads.cols { grid-template-columns: minmax(0, 0.95fr) repeat(3, minmax(0, 1.2fr)); }
+  .heads { position: sticky; z-index: 3; top: 0; padding: 0.7rem clamp(1.1rem, 2vw, 1.75rem); background: var(--page); box-shadow: 0 0 0 2px var(--page); }
+  .heads > span { display: block; }
+  .heads > div { display: flex; align-items: center; gap: 0.8rem; font-size: 1.12rem; }
+  .heads b { margin: 0; }
+  .heads .pic { flex: none; width: var(--pic); border-radius: 12px; }
+
+  .map { --bend: 4.6rem; --track: clamp(0.95rem, 1.5vw, 1.35rem); }
+  .lines { stroke-width: clamp(9px, 0.83vw, 12px); }
+  .zone h2 { font-size: clamp(1.5rem, 2.9vw, 2.7rem); }
+  .stop, .zone .group-title { display: grid; grid-template-columns: minmax(0, 0.95fr) repeat(3, minmax(0, 1.2fr)); column-gap: var(--gap); align-items: center; }
+  .stop { row-gap: 3.6rem; }
+  .map > .stop { padding-inline: clamp(1.1rem, 2vw, 1.75rem); }
+  .stop > :is(h2, h3), .zone .group-title > * { grid-column: 1; }
+  .split { grid-column: 2 / -1; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: center; margin-right: calc(-1 * var(--gap)); }
+  .answer { grid-column: var(--from) / var(--to); padding-right: var(--gap); }
+  .marks { width: var(--pic); margin-right: 0.8rem; }
+  .station { height: 1.6rem; padding: 0 0.8rem; }
+  .text b { font-size: clamp(1.1rem, 1.75vw, 1.6rem); }
+
+  .row { scroll-margin-top: calc(var(--pic) + 1.5rem); }
+  .cell b { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .reason { grid-column: 2 / -1; }
+  .more .cell:nth-child(2) { grid-column: 2; }
+}
+
+/* On paper, all words show, wherever the visitor has scrolled to and whichever rows are open.
+   The lines stay out, because they are measured for the screen. */
+@media print {
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; } /* or white text ends up on white paper */
+  .lines { display: none; }
+  .live :is(.text, .station::before) { opacity: 1; transform: none; transition: none; }
+  .more { grid-template-rows: 1fr; visibility: visible; transition: none; }
+  .line h3 svg { display: none; }
+  .heads { position: static; }
+}
