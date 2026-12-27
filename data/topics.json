@@ -1,0 +1,289 @@
+[
+  {
+    "part": "hypothesis",
+    "name": "Core claim",
+    "label": "same",
+    "explanation": "All three start from the same claim: more species mean more resistance.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "The more species a community has, the harder it is to invade.",
+        "map": ["more species mean more resistance"],
+        "ids": ["Beisner-H1"]
+      },
+      "capers-2007": {
+        "summary": "Where there are more native species, there should be fewer invasive species.",
+        "map": ["more species mean more resistance"],
+        "ids": ["Capers-H1"]
+      },
+      "yamanishi-2012": {
+        "summary": "Species richness is seen as a factor that prevents invasions.",
+        "map": ["more species mean more resistance"],
+        "ids": ["Yamanishi-H1"]
+      }
+    }
+  },
+  {
+    "part": "hypothesis",
+    "name": "Who invades",
+    "label": "meaning",
+    "explanation": "In Capers and Yamanishi, the invaders aren’t native. In Beisner, the invader is a native species that is new to the pool. So Beisner tests resistance to newcomers, not to exotic species.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "One ostracod species, *Potamocypris* sp. It’s a native species that the researchers added to the pools.",
+        "map": ["a native species"],
+        "ids": ["Beisner-H3", "Beisner-M4"]
+      },
+      "capers-2007": {
+        "summary": "8 invasive plant species.",
+        "map": ["introduced species"],
+        "ids": ["Capers-H3", "Capers-X3"]
+      },
+      "yamanishi-2012": {
+        "summary": "One introduced species, the apple snail *Pomacea canaliculata*.",
+        "map": ["introduced species"],
+        "ids": ["Yamanishi-H3"]
+      }
+    }
+  },
+  {
+    "part": "hypothesis",
+    "name": "Who resists",
+    "label": "meaning",
+    "explanation": "In Yamanishi, introduced species count as resisters too. In Capers and Beisner, only native species do. Some of Yamanishi’s tests count only part of the animals: the native ones or the predators.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "The resident community: up to seven small crustacean species.",
+        "map": ["native species"],
+        "ids": ["Beisner-H4", "Beisner-T1", "Beisner-T2", "Beisner-T3", "Beisner-T4"]
+      },
+      "capers-2007": {
+        "summary": "The native submerged and floating-leaved plants.",
+        "map": ["native species"],
+        "ids": ["Capers-H4", "Capers-T1", "Capers-T2", "Capers-T3", "Capers-T4", "Capers-T5", "Capers-T6"]
+      },
+      "yamanishi-2012": {
+        "summary": "The local animals of 4 cm or more, native and introduced.",
+        "map": ["native and introduced species"],
+        "ids": ["Yamanishi-H4", "Yamanishi-T1", "Yamanishi-T2", "Yamanishi-T3", "Yamanishi-T4", "Yamanishi-T5", "Yamanishi-T6"]
+      }
+    }
+  },
+  {
+    "part": "hypothesis",
+    "name": "How resistance works",
+    "label": "meaning",
+    "explanation": "In Capers and Beisner, the residents compete with the invader. In Yamanishi, predators eat it.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "Competition: with more species, fewer types of resources are left unused.",
+        "map": ["competition"],
+        "ids": ["Beisner-H2"]
+      },
+      "capers-2007": {
+        "summary": "Competition: more native species fill more of the available niches.",
+        "map": ["competition"],
+        "ids": ["Capers-H2"]
+      },
+      "yamanishi-2012": {
+        "summary": "Predation: local predators eat the snails.",
+        "map": ["predation"],
+        "ids": ["Yamanishi-H2", "Yamanishi-H6"]
+      }
+    }
+  },
+  {
+    "part": "hypothesis",
+    "name": "What resistance comes from",
+    "label": "meaning",
+    "explanation": "The core claim is about the number of species. Density, one strong species and the number of individuals are other sources, so those tests aren’t about the core claim. Whether any native plant grows in a plot still counts, because that compares no species with at least one. The number of predator species is a number of species too.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "The number of resident species, or one strong competitor (*Alona davidii*).",
+        "map": ["the number of species", "or one strong competitor"],
+        "ids": ["Beisner-H6", "Beisner-T1", "Beisner-T2", "Beisner-T3", "Beisner-T4"]
+      },
+      "capers-2007": {
+        "summary": "The number of native species, whether any native plant grows there at all, or how densely native plants grow.",
+        "map": ["the number of species", "or plant density"],
+        "ids": ["Capers-H6", "Capers-T1", "Capers-T2", "Capers-T3", "Capers-T4", "Capers-T5", "Capers-T6"]
+      },
+      "yamanishi-2012": {
+        "summary": "The number of species (all animals, only native ones or only predators), or the number of individuals.",
+        "map": ["the number of species", "or the number of individuals"],
+        "ids": ["Yamanishi-H6", "Yamanishi-T1", "Yamanishi-T2", "Yamanishi-T3", "Yamanishi-T4", "Yamanishi-T5", "Yamanishi-T6"]
+      }
+    }
+  },
+  {
+    "part": "operationalization",
+    "name": "Measure of invasion success",
+    "label": "measurement",
+    "explanation": "I count this as measurement, because each study counts something else. You could also argue for meaning: Yamanishi says that resistance isn’t all or nothing. There it means fewer snails, not none.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "Proportion of pools invaded, invader density, and how dominant the invader is (its D-value).",
+        "map": ["proportion of pools invaded", "plus invader density and dominance"],
+        "ids": ["Beisner-M5", "Beisner-T1", "Beisner-T2", "Beisner-T3"]
+      },
+      "capers-2007": {
+        "summary": "Number of invasive species, or whether a single invasive species occurs in the plot.",
+        "map": ["number of invasive species", "or whether a single invasive species occurs"],
+        "ids": ["Capers-T1", "Capers-T2", "Capers-T3", "Capers-T4", "Capers-T5"]
+      },
+      "yamanishi-2012": {
+        "summary": "Snail abundance. The tethering experiment measures predation pressure instead.",
+        "map": ["snail abundance", "or predation pressure"],
+        "ids": ["Yamanishi-H8", "Yamanishi-M3", "Yamanishi-M4", "Yamanishi-T1", "Yamanishi-T2", "Yamanishi-T3", "Yamanishi-T5"]
+      }
+    }
+  },
+  {
+    "part": "operationalization",
+    "name": "Measure of species richness",
+    "label": "measurement",
+    "explanation": "All three use the number of species. Capers and Yamanishi count what is there, Beisner sets it.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "2, 4, 6 or 7 resident species, set at the start.",
+        "map": ["set at the start"],
+        "ids": ["Beisner-M3", "Beisner-T1", "Beisner-T2", "Beisner-T3"]
+      },
+      "capers-2007": {
+        "summary": "Number of native species, counted in plots, lakes and counties.",
+        "map": ["counted in the field"],
+        "ids": ["Capers-T1", "Capers-T2", "Capers-T3", "Capers-T4", "Capers-T5"]
+      },
+      "yamanishi-2012": {
+        "summary": "Number of species caught with a hand net and traps. Also split into native and introduced, and into predators and non-predators.",
+        "map": ["counted in the field"],
+        "ids": ["Yamanishi-M2", "Yamanishi-T1", "Yamanishi-T2", "Yamanishi-T3", "Yamanishi-T5"]
+      }
+    }
+  },
+  {
+    "part": "operationalization",
+    "name": "Design",
+    "label": "measurement",
+    "explanation": "Only Beisner sets the number of species, so only Beisner can show cause and effect. But all pools of a richness level got the same species, so the number of species can’t be told apart from which species they are.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "Experiment with 120 pools.",
+        "map": ["experiment"],
+        "ids": ["Beisner-M1", "Beisner-M3"]
+      },
+      "capers-2007": {
+        "summary": "Survey of 103 lakes and ponds.",
+        "map": ["survey"],
+        "ids": ["Capers-M1", "Capers-X1"]
+      },
+      "yamanishi-2012": {
+        "summary": "Survey of 31 sites, plus a one-day tethering experiment.",
+        "map": ["survey", "plus a one-day experiment"],
+        "ids": ["Yamanishi-M1"]
+      }
+    }
+  },
+  {
+    "part": "operationalization",
+    "name": "Scale",
+    "label": "measurement",
+    "explanation": "I count another scale as measurement. Capers expects the scale to matter: a negative correlation in small plots, a positive one across large areas.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "Containers with 500 ml of water.",
+        "map": ["500 ml containers"],
+        "ids": ["Beisner-M2", "Beisner-T1", "Beisner-T2", "Beisner-T3"]
+      },
+      "capers-2007": {
+        "summary": "Plots 2 m across, whole lakes, and counties.",
+        "map": ["plots, lakes and counties"],
+        "ids": ["Capers-H5", "Capers-M2", "Capers-X6", "Capers-T1", "Capers-T2", "Capers-T3", "Capers-T4", "Capers-T5"]
+      },
+      "yamanishi-2012": {
+        "summary": "Sites in small rivers and canals of one river basin.",
+        "map": ["river and canal sites"],
+        "ids": ["Yamanishi-X1", "Yamanishi-X7", "Yamanishi-T1", "Yamanishi-T2", "Yamanishi-T3", "Yamanishi-T5"]
+      }
+    }
+  },
+  {
+    "part": "context",
+    "name": "Place",
+    "label": "neither",
+    "explanation": "Hi-Knowledge files all three under freshwater. But lakes, small containers and a polluted river are very different settings.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "Containers used as artificial rock pools, outdoors on the north coast of Jamaica.",
+        "ids": ["Beisner-X1", "Beisner-M2"]
+      },
+      "capers-2007": {
+        "summary": "Lakes and ponds in Connecticut, USA.",
+        "ids": ["Capers-X1"]
+      },
+      "yamanishi-2012": {
+        "summary": "Small rivers and canals of an urban river basin in western Japan, with highly polluted water and relatively few species.",
+        "ids": ["Yamanishi-X1"]
+      }
+    }
+  },
+  {
+    "part": "context",
+    "name": "Other conditions",
+    "label": "neither",
+    "explanation": "Each paper also looks at something besides the resident species. With more nutrients, more pools were invaded (Beisner-T5). Where there were more snails in the rice field, there were also more at the site (Yamanishi-T7). In Capers, lakes didn’t differ more in species where water conditions varied more (Capers-T8).",
+    "studies": {
+      "beisner-2006": {
+        "summary": "Nutrients, set at three levels. A fine mesh kept predators out.",
+        "ids": ["Beisner-H7", "Beisner-X4", "Beisner-X5", "Beisner-X6"]
+      },
+      "capers-2007": {
+        "summary": "Environmental heterogeneity, tested with water conditions such as pH. Disturbance is discussed, not measured.",
+        "ids": ["Capers-H7", "Capers-X7", "Capers-X8"]
+      },
+      "yamanishi-2012": {
+        "summary": "Propagule pressure, measured as snail abundance in the nearest rice field upstream.",
+        "ids": ["Yamanishi-H7", "Yamanishi-X6", "Yamanishi-X8"]
+      }
+    }
+  },
+  {
+    "part": "evidence",
+    "name": "Verdicts without Neutral",
+    "label": "neither",
+    "explanation": "Capers and Yamanishi mostly point in opposite directions. But they also differ in who invades, who resists and how resistance works. So one result doesn’t refute the other.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "Supported in test 1, Undecided in test 2, Questioned in test 3.",
+        "ids": ["Beisner-T1", "Beisner-T2", "Beisner-T3"]
+      },
+      "capers-2007": {
+        "summary": "Questioned in all five tests.",
+        "ids": ["Capers-T1", "Capers-T2", "Capers-T3", "Capers-T4", "Capers-T5"]
+      },
+      "yamanishi-2012": {
+        "summary": "Supported in tests 1 to 3, Questioned in test 5.",
+        "ids": ["Yamanishi-T1", "Yamanishi-T2", "Yamanishi-T3", "Yamanishi-T5"]
+      }
+    }
+  },
+  {
+    "part": "evidence",
+    "name": "Authors’ conclusion",
+    "label": "neither",
+    "explanation": "Hi-Knowledge gives one label per paper or measure, I give one verdict per test. That’s why Beisner is Supported there and mixed here.",
+    "studies": {
+      "beisner-2006": {
+        "summary": "Communities with more species resist better, mainly because of *Alona*. Hi-Knowledge labels it Supported, for establishment and for abundance.",
+        "ids": ["Beisner-E1"]
+      },
+      "capers-2007": {
+        "summary": "Native species richness doesn’t cause resistance, but dense native plants may limit some invaders. Hi-Knowledge labels it Questioned.",
+        "ids": ["Capers-E1"]
+      },
+      "yamanishi-2012": {
+        "summary": "Biotic resistance regulates snail abundance, and both native and introduced predators are important. Hi-Knowledge labels it Supported.",
+        "ids": ["Yamanishi-E1"]
+      }
+    }
+  }
+]

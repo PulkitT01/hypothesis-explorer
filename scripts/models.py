@@ -13,9 +13,10 @@ from enum import StrEnum
 from pathlib import Path
 from typing import Literal, Self
 
-from pydantic import BaseModel, ConfigDict, model_validator
+from pydantic import BaseModel, ConfigDict, TypeAdapter, model_validator
 
 STUDIES = Path(__file__).parent.parent / "data" / "studies"
+TOPICS = STUDIES.parent / "topics.json"
 
 
 class Model(BaseModel):
@@ -224,6 +225,34 @@ class Paper(Model):
         return self
 
 
+class TopicLabel(StrEnum):
+    SAME = "same"
+    MEANING = "meaning"
+    MEASUREMENT = "measurement"
+    NEITHER = "neither"
+
+
+class TopicSummary(Model):
+    """One study's cell in a row of the table."""
+
+    summary: str
+    map: list[str] = []
+    """The study's words on the map: its answer first, then what it also does, if anything.
+    Studies with the same words share a point."""
+    ids: list[str]
+    """The statements and tests behind the summary."""
+
+
+class Topic(Model):
+    """One row of the table, in data/topics.json. The page leaves out those labelled "neither"."""
+
+    part: Literal["hypothesis", "operationalization", "context", "evidence"]
+    name: str
+    label: TopicLabel
+    explanation: str
+    studies: dict[str, TopicSummary]
+
+
 # Access
 
 
@@ -236,7 +265,18 @@ def load_all() -> list[Paper]:
     return [load(path.stem) for path in sorted(STUDIES.glob("*.json"))]
 
 
-MEANING = ("invader_origin", "resister_origin", "comes_from", "works_by")
+def load_topics() -> list[Topic]:
+    return TypeAdapter(list[Topic]).validate_json(TOPICS.read_text(encoding="utf-8"))
+
+
+MEANING = (
+    "invaders",
+    "invader_origin",
+    "resisters",
+    "resister_origin",
+    "comes_from",
+    "works_by",
+)
 MEASUREMENT = ("success", "scale", "design")
 
 
