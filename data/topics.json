@@ -230,38 +230,38 @@
     "part": "context",
     "name": "Other conditions",
     "label": "neither",
-    "explanation": "Each paper also looks at something besides the resident species. With more nutrients, more pools were invaded (Beisner-T5). Where there were more snails in the rice field, there were also more at the site (Yamanishi-T7). In Capers, lakes didn’t differ more in species where water conditions varied more (Capers-T8).",
+    "explanation": "Each paper also looks at something besides the resident species. With more nutrients, more pools were invaded (Beisner). Where there were more snails in the rice field, there were also more at the site (Yamanishi). In Capers, lakes didn’t differ more in species where water conditions varied more.",
     "studies": {
       "beisner-2006": {
         "summary": "Nutrients, set at three levels. A fine mesh kept predators out.",
-        "ids": ["Beisner-H7", "Beisner-X4", "Beisner-X5", "Beisner-X6"]
+        "ids": ["Beisner-H7", "Beisner-X4", "Beisner-X5", "Beisner-X6", "Beisner-T5"]
       },
       "capers-2007": {
         "summary": "Environmental heterogeneity, tested with water conditions such as pH. Disturbance is discussed, not measured.",
-        "ids": ["Capers-H7", "Capers-X7", "Capers-X8"]
+        "ids": ["Capers-H7", "Capers-X7", "Capers-X8", "Capers-T8"]
       },
       "yamanishi-2012": {
         "summary": "Propagule pressure, measured as snail abundance in the nearest rice field upstream.",
-        "ids": ["Yamanishi-H7", "Yamanishi-X6", "Yamanishi-X8"]
+        "ids": ["Yamanishi-H7", "Yamanishi-X6", "Yamanishi-X8", "Yamanishi-T7"]
       }
     }
   },
   {
     "part": "evidence",
-    "name": "Verdicts without Neutral",
+    "name": "Verdicts",
     "label": "neither",
-    "explanation": "Capers and Yamanishi mostly point in opposite directions. But they also differ in who invades, who resists and how resistance works. So one result doesn’t refute the other.",
+    "explanation": "Capers and Yamanishi mostly point in opposite directions. But they also differ in who resists and how resistance works. So one result doesn’t refute the other. I left out results that aren’t about the number of species.",
     "studies": {
       "beisner-2006": {
-        "summary": "Supported in test 1, Undecided in test 2, Questioned in test 3.",
+        "summary": "Supported for the proportion of pools invaded, Undecided for invader density, Questioned for how dominant the invader is.",
         "ids": ["Beisner-T1", "Beisner-T2", "Beisner-T3"]
       },
       "capers-2007": {
-        "summary": "Questioned in all five tests.",
+        "summary": "Questioned at every scale: in plots, lakes and counties.",
         "ids": ["Capers-T1", "Capers-T2", "Capers-T3", "Capers-T4", "Capers-T5"]
       },
       "yamanishi-2012": {
-        "summary": "Supported in tests 1 to 3, Questioned in test 5.",
+        "summary": "Supported for snail abundance, Questioned for predation pressure.",
         "ids": ["Yamanishi-T1", "Yamanishi-T2", "Yamanishi-T3", "Yamanishi-T5"]
       }
     }
@@ -270,7 +270,7 @@
     "part": "evidence",
     "name": "Authors’ conclusion",
     "label": "neither",
-    "explanation": "Hi-Knowledge gives one label per paper or measure, I give one verdict per test. That’s why Beisner is Supported there and mixed here.",
+    "explanation": "Hi-Knowledge gives one label per paper or measure, I give one verdict per result. That’s why Beisner is Supported there and mixed here.",
     "studies": {
       "beisner-2006": {
         "summary": "Communities with more species resist better, mainly because of *Alona*. Hi-Knowledge labels it Supported, for establishment and for abundance.",
