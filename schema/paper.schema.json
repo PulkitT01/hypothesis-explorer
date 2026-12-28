@@ -300,7 +300,7 @@
     "Origin": {
       "enum": [
         "native",
-        "introduced",
+        "non-native",
         "native and introduced"
       ],
       "title": "Origin",

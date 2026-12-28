@@ -35,12 +35,12 @@
       },
       "capers-2007": {
         "summary": "8 invasive plant species.",
-        "map": ["introduced species"],
+        "map": ["non-native species"],
         "ids": ["Capers-H3", "Capers-X3"]
       },
       "yamanishi-2012": {
         "summary": "One introduced species, the apple snail *Pomacea canaliculata*.",
-        "map": ["introduced species"],
+        "map": ["non-native species"],
         "ids": ["Yamanishi-H3"]
       }
     }
@@ -72,7 +72,7 @@
     "part": "hypothesis",
     "name": "How resistance works",
     "label": "meaning",
-    "explanation": "In Capers and Beisner, the residents compete with the invader. In Yamanishi, predators eat it.",
+    "explanation": "In Capers and Beisner, the residents are expected to compete with the invader. In Yamanishi, predators eat it. Capers doubts that competition matters much for these plants.",
     "studies": {
       "beisner-2006": {
         "summary": "Competition: with more species, fewer types of resources are left unused.",
@@ -82,34 +82,34 @@
       "capers-2007": {
         "summary": "Competition: more native species fill more of the available niches.",
         "map": ["competition"],
-        "ids": ["Capers-H2"]
+        "ids": ["Capers-H2", "Capers-H5", "Capers-X7"]
       },
       "yamanishi-2012": {
         "summary": "Predation: local predators eat the snails.",
         "map": ["predation"],
-        "ids": ["Yamanishi-H2", "Yamanishi-H6"]
+        "ids": ["Yamanishi-H5", "Yamanishi-H6"]
       }
     }
   },
   {
     "part": "hypothesis",
     "name": "What resistance comes from",
-    "label": "meaning",
-    "explanation": "The core claim is about the number of species. Density, one strong species and the number of individuals are other sources, so those tests aren’t about the core claim. Whether any native plant grows in a plot still counts, because that compares no species with at least one. The number of predator species is a number of species too.",
+    "label": "same",
+    "explanation": "All three test the number of species, so this isn’t a difference in what the hypothesis means. This row shows what each study set out to test, not what it found. Capers also tests density and Yamanishi the number of individuals, but those tests aren’t about the core claim. Whether any native plant grows in a plot still counts, because that compares no species with at least one. The number of predator species is a number of species too. Beisner’s authors explain their results with one strong competitor, *Alona davidii*, but that wasn’t part of their hypothesis.",
     "studies": {
       "beisner-2006": {
-        "summary": "The number of resident species, or one strong competitor (*Alona davidii*).",
-        "map": ["the number of species", "or one strong competitor"],
-        "ids": ["Beisner-H6", "Beisner-T1", "Beisner-T2", "Beisner-T3", "Beisner-T4"]
+        "summary": "The number of resident species.",
+        "map": ["the number of species"],
+        "ids": ["Beisner-H1", "Beisner-H6", "Beisner-T1", "Beisner-T2", "Beisner-T3", "Beisner-T4"]
       },
       "capers-2007": {
         "summary": "The number of native species, whether any native plant grows there at all, or how densely native plants grow.",
-        "map": ["the number of species", "or plant density"],
+        "map": ["the number of species"],
         "ids": ["Capers-H6", "Capers-T1", "Capers-T2", "Capers-T3", "Capers-T4", "Capers-T5", "Capers-T6"]
       },
       "yamanishi-2012": {
         "summary": "The number of species (all animals, only native ones or only predators), or the number of individuals.",
-        "map": ["the number of species", "or the number of individuals"],
+        "map": ["the number of species"],
         "ids": ["Yamanishi-H6", "Yamanishi-T1", "Yamanishi-T2", "Yamanishi-T3", "Yamanishi-T4", "Yamanishi-T5", "Yamanishi-T6"]
       }
     }

@@ -234,7 +234,7 @@
       "hypothesis": {
         "version": "More native species in a plot, fewer invasive species.",
         "invaders": "invasive plants",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "native plants",
         "resister_origin": "native",
         "comes_from": "number of species",
@@ -279,7 +279,7 @@
       "hypothesis": {
         "version": "More native species in a plot, fewer invasive species.",
         "invaders": "invasive plants",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "native plants",
         "resister_origin": "native",
         "comes_from": "number of species",
@@ -327,7 +327,7 @@
       "hypothesis": {
         "version": "More native species in a lake, fewer invasive species.",
         "invaders": "invasive plants",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "native plants",
         "resister_origin": "native",
         "comes_from": "number of species",
@@ -375,7 +375,7 @@
       "hypothesis": {
         "version": "More native species in a county, fewer invasive species.",
         "invaders": "invasive plants",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "native plants",
         "resister_origin": "native",
         "comes_from": "number of species",
@@ -429,7 +429,7 @@
       "hypothesis": {
         "version": "Where native plants grow, invasive species are less likely.",
         "invaders": "invasive plants",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "native plants",
         "resister_origin": "native",
         "comes_from": "presence",
@@ -479,7 +479,7 @@
       "hypothesis": {
         "version": "Where native plants grow more densely, invasive species are less likely.",
         "invaders": "invasive plants",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "native plants",
         "resister_origin": "native",
         "comes_from": "density",
