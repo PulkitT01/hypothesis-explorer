@@ -36,7 +36,7 @@
     {
       "id": "Yamanishi-H2",
       "field": "Mechanism",
-      "text": "The paper focuses on predation. It says that most studies look at competition, and that the role of predator communities isn't well understood.",
+      "text": "The paper focuses on predation. It says that studies that look at mechanisms normally focus on competition, and that the role of predator communities isn't well understood.",
       "source": {
         "page": 1344,
         "where": "p. 1344, Introduction, paragraph 1 (starts on p. 1343)",
@@ -266,7 +266,7 @@
       "hypothesis": {
         "version": "More animal species at a site, lower snail abundance.",
         "invaders": "*Pomacea canaliculata*",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "all local animals",
         "resister_origin": "native and introduced",
         "comes_from": "number of species",
@@ -318,7 +318,7 @@
       "hypothesis": {
         "version": "More native species at a site, lower snail abundance.",
         "invaders": "*Pomacea canaliculata*",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "native animals",
         "resister_origin": "native",
         "comes_from": "number of species",
@@ -370,7 +370,7 @@
       "hypothesis": {
         "version": "Predators, not competitors, keep snail abundance down: more predator species, fewer snails.",
         "invaders": "*Pomacea canaliculata*",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "predators",
         "resister_origin": "native and introduced",
         "comes_from": "number of species",
@@ -424,7 +424,7 @@
       "hypothesis": {
         "version": "More individual animals at a site, lower snail abundance.",
         "invaders": "*Pomacea canaliculata*",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "all local animals",
         "resister_origin": "native and introduced",
         "comes_from": "number of individuals",
@@ -482,7 +482,7 @@
       "hypothesis": {
         "version": "More predator species at a site, higher predation pressure.",
         "invaders": "*Pomacea canaliculata*",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "predators",
         "resister_origin": "native and introduced",
         "comes_from": "number of species",
@@ -523,7 +523,7 @@
       "hypothesis": {
         "version": "More individual predators at a site, higher predation pressure.",
         "invaders": "*Pomacea canaliculata*",
-        "invader_origin": "introduced",
+        "invader_origin": "non-native",
         "resisters": "predators",
         "resister_origin": "native and introduced",
         "comes_from": "number of individuals",

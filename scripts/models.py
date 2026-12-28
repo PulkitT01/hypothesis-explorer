@@ -35,7 +35,7 @@ class Verdict(StrEnum):
 
 class Origin(StrEnum):
     NATIVE = "native"
-    INTRODUCED = "introduced"
+    NON_NATIVE = "non-native"
     BOTH = "native and introduced"
 
 
