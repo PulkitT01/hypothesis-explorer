@@ -150,6 +150,8 @@ const openLinked = () => {
   return target;
 };
 addEventListener("hashchange", openLinked);
+// The second click on the link in the intro doesn't change the address, so it has to open the row itself.
+document.querySelector(".claim a").addEventListener("click", () => setTimeout(openLinked));
 
 app.addEventListener("click", (e) => {
   const link = e.target.closest(".stop a");

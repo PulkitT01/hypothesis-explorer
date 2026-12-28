@@ -390,7 +390,7 @@
         }
       },
       "evidence": {
-        "result": "Predator richness is a significant variable in the best-fit model (F = 14.23, P < 0.001), with a negative link in Fig. 2e. Non-predator richness wasn't selected. Of the four groups in the finer split, only native predators have a significant effect (F = 16.96, P < 0.001).",
+        "result": "Predator richness is a significant variable in the best-fit model (F = 14.23, P < 0.001), with a negative link in Fig. 2e. Non-predator richness wasn't selected. Of the four groups (native and introduced predators, native and introduced non-predators), only native predators have a significant effect (F = 16.96, P < 0.001).",
         "statistics": [
           {
             "about": "predator richness",
