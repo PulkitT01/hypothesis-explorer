@@ -39,7 +39,7 @@ def test_topics_point_to_their_own_paper():
             assert set(cell.ids) <= ids[paper], (topic.name, paper)
 
 
-def test_rows_on_the_page_are_ready_for_the_map():
+def test_rows_on_the_map_are_ready_for_it():
     shown = [t for t in load_topics() if t.label != "neither"]
     studies = list(shown[0].studies)
     assert sorted(studies) == [p.id for p in load_all()]

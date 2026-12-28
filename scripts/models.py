@@ -244,7 +244,7 @@ class TopicSummary(Model):
 
 
 class Topic(Model):
-    """One row of the table, in data/topics.json. The page leaves out those labelled "neither"."""
+    """One row of the table, in data/topics.json. The map leaves out those labelled "neither"."""
 
     part: Literal["hypothesis", "operationalization", "context", "evidence"]
     name: str

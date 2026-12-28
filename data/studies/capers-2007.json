@@ -232,7 +232,7 @@
     {
       "id": "Capers-T1",
       "hypothesis": {
-        "version": "More native species in a plot, fewer invasive species.",
+        "version": "More native species in a plot, fewer invasive species (within each lake).",
         "invaders": "invasive plants",
         "invader_origin": "non-native",
         "resisters": "native plants",
@@ -269,7 +269,7 @@
         ],
         "source": {
           "page": 3137,
-          "where": "p. 3137, Results, Native–invasive correlation, paragraph 1. The 37 is in the Abstract on p. 3135",
+          "where": "p. 3137, Results, Native–invasive correlation, paragraph 1, and Abstract on p. 3135",
           "phrase": "invasives occurred in samples. Correlation was negative"
         }
       }
@@ -277,7 +277,7 @@
     {
       "id": "Capers-T2",
       "hypothesis": {
-        "version": "More native species in a plot, fewer invasive species.",
+        "version": "More native species in a plot, fewer invasive species (across all lakes).",
         "invaders": "invasive plants",
         "invader_origin": "non-native",
         "resisters": "native plants",

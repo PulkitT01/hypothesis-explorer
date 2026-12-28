@@ -8,6 +8,7 @@ const app = document.getElementById("app");
 const LABELS = {
   meaning: ["Meaning", "The studies mean something different by the hypothesis."],
   measurement: ["Measurement", "They mean the same, but tested it differently."],
+  neither: ["Context and evidence", 'Where each study was done and what it found. The verdicts are mine, the <a href="https://v2020.hi-knowledge.org/invasion-biology/">Hi-Knowledge</a> labels are theirs.'],
 };
 // The part of each drawing that stands for its study
 const CROPS = {
@@ -19,6 +20,7 @@ const CROPS = {
 let topics = [];
 let ids = []; // the studies, in the order of their lines
 let sources = {}; // where to look up each statement and test
+let results = {}; // the same, but for a test it's the verdict, what it tested and where its result is
 
 // Text
 
@@ -92,7 +94,7 @@ const mapPart = () => `<div class="map">
 // The table
 
 /** The pages and search phrases behind a cell, with each page named once. */
-const places = (list) => `<ul class="places">${[...Map.groupBy(list.map((id) => sources[id]), (s) => s.where)]
+const places = (list, lookup) => `<ul class="places">${[...Map.groupBy(list.map((id) => lookup[id]), (s) => s.where)]
   .map(([where, found]) => {
     const phrases = new Set(found.map((s) => `<q>${escape(s.phrase)}</q>`));
     return `<li>${escape(where)}. Search for ${[...phrases].join(" or ")}</li>`;
@@ -109,7 +111,7 @@ const row = (topic) => `<div class="row" id="${slug(topic)}">
     </div>
     <div class="more" inert><div><div class="cols">
       <p class="reason">${rich(topic.explanation)}</p>
-      ${cells(topic, (cell) => places(cell.ids))}
+      ${cells(topic, (cell) => places(cell.ids, topic.label === "neither" ? results : sources))}
     </div></div></div>
   </div>`;
 
@@ -121,7 +123,7 @@ const group = (label) => `<section class="group ${label}">
 const tablePart = () => `<div class="table">
     ${heads()}
     <section class="group same">${labelled("same").map(row).join("")}</section>
-    ${group("meaning")}${group("measurement")}
+    ${group("meaning")}${group("measurement")}${group("neither")}
   </div>`;
 
 // The papers
@@ -173,7 +175,7 @@ const read = async (path) => {
 };
 
 try {
-  topics = (await read("data/topics.json")).filter((t) => t.label !== "neither");
+  topics = await read("data/topics.json");
   ids = Object.keys(topics[0].studies);
   const papers = await Promise.all(ids.map((id) => read(`data/studies/${id}.json`)));
   sources = Object.fromEntries(
@@ -182,6 +184,11 @@ try {
       ...p.tests.map((t) => [t.id, t.operationalization.source]),
     ]),
   );
+  results = { ...sources };
+  for (const { id, hypothesis, evidence } of papers.flatMap((p) => p.tests)) {
+    const verdict = evidence.verdict === "neutral" ? "" : `${evidence.verdict[0].toUpperCase()}${evidence.verdict.slice(1)}: `;
+    results[id] = { ...evidence.source, where: `${verdict}${hypothesis.version} ${evidence.source.where}` };
+  }
 
   app.innerHTML = mapPart() + tablePart() + papersPart(papers);
   drawLines(app.querySelector(".map"), app.querySelector(".table"), ids);
