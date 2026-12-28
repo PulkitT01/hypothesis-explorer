@@ -44,10 +44,18 @@ const labelTitle = (label) => `<div class="group-title"><h2>${LABELS[label][0]}<
 /** The middle of the lines of some studies, counted from the left. */
 const lane = (at) => at.reduce((sum, id) => sum + ids.indexOf(id), 0) / at.length;
 
-const who = (at) =>
-  at.length === ids.length ? "all three" : at.map((id) => nameOf(id).split(" ")[0]).join(" and ");
+const first = (id) => nameOf(id).split(" ")[0];
+const dot = (id) => `<span class="dot" style="background: var(--${id})"></span>`;
 
-/** One row of points. Studies with the same words share a point. */
+const who = (at) => (at.length === ids.length ? "all three" : at.map(first).join(" and "));
+
+/** The same for phones, with a dot in the color of each line. */
+const dotted = (at) =>
+  at.length === ids.length
+    ? `${at.map(dot).join("")}all three`
+    : at.map((id) => `<span class="name">${dot(id)}${first(id)}</span>`).join("");
+
+/** One row of points. Studies with the same words share a point. On phones, a point is a box in the colors of its lines. */
 const split = (topic, row) => {
   const words = (id) => topic.studies[id].map[row];
   const points = [...Map.groupBy(ids.filter(words), words)];
@@ -55,9 +63,11 @@ const split = (topic, row) => {
   return `<ul class="split${row ? " extra" : ""}">${points
     .map(([text, at], i) => {
       const end = points[i + 1] ? 2 * lane(points[i + 1][1]) + 1 : 2 * ids.length + 1;
-      return `<li class="answer" style="--lane: ${lane(at)}; --from: ${2 * lane(at) + 1}; --to: ${end}">
+      // shortcut: on phones, a box only covers studies next to each other, change this once only the outer two agree
+      const colors = at.map((id, n) => `var(--${id}) 0 ${(100 * (n + 1)) / at.length}%`);
+      return `<li class="answer" style="--from: ${2 * lane(at) + 1}; --to: ${end}; --first: ${ids.indexOf(at[0]) + 1}; --count: ${at.length}; --outline: linear-gradient(90deg, ${colors})">
         <span class="marks"><span class="station">${at.map((id) => `<i data-study="${id}"></i>`).join("")}</span></span>
-        <span class="text"><b>${unbroken(text)}</b> <small>${who(at)}</small></span></li>`;
+        <span class="text"><b>${unbroken(text)}</b> <small>${who(at)}</small><span class="dotted" aria-hidden="true">${dotted(at)}</span></span></li>`;
     })
     .join("")}</ul>`;
 };
@@ -72,7 +82,7 @@ const zone = (label) => `<section class="group zone ${label}">
   </section>`;
 
 const mapPart = () => `<div class="map">
-    <svg class="lines" aria-hidden="true">${ids.map((id) => `<path data-study="${id}"/>`).join("")}</svg>
+    <svg class="lines" aria-hidden="true">${ids.map((id) => `<path data-study="${id}" style="stroke: var(--${id})"/>`).join("")}</svg>
     ${heads()}
     ${labelled("same").map((t) => stop(t, "h2")).join("")}
     ${zone("meaning")}${zone("measurement")}

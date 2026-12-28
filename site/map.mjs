@@ -34,26 +34,37 @@ export const drawLines = (map, table, ids) => {
     const byStudy = (list) => Object.fromEntries([...list].map((el) => [el.dataset.study, place(el).x]));
 
     // The lines start below the pictures, or below the names if these stand under the pictures.
-    const heads = map.querySelector(".heads");
+    const heads = map.querySelector(".heads"), last = map.querySelector(".last > div");
     const beside = getComputedStyle(heads.lastElementChild).display === "flex";
     const start = Math.max(...[...heads.querySelectorAll(beside ? ".pic" : "b")].map((el) => place(el).bottom));
     height = place(table).top + parseFloat(getComputedStyle(table.querySelector(".heads")).paddingTop);
 
     const rows = [
       { top: start, bottom: start, x: byStudy(heads.querySelectorAll(".pic")) },
-      ...[...map.querySelectorAll(".split")].map((el) => ({
-        top: place(el.matches(".extra") ? el : el.parentElement).top, // on phones, the stop's name comes first
+      // On phones, the lines pass the titles of the two parts as well.
+      ...[...map.querySelectorAll(beside ? ".split" : ".split, .group-title")].map((el) => ({
+        title: el.matches(".extra") ? null : el.previousElementSibling,
+        top: place(el.matches(".extra, .group-title") ? el : el.parentElement).top, // on phones, the stop's name comes first
         bottom: place(el).bottom,
         x: byStudy(el.querySelectorAll("i")),
       })),
-      { ...place(map.querySelector(".last > div")), x: {} },
-      { top: height, bottom: height, x: byStudy(table.querySelectorAll(".heads .pic")) },
+      { ...place(last), title: last, x: {} },
+      { top: height, bottom: height, x: beside ? byStudy(table.querySelectorAll(".heads .pic")) : {} },
     ];
-    rows.at(-2).x = rows.at(-3).x; // straight past the title of the table
+    // Straight past a title without points, and on phones straight down to the pictures
+    rows.forEach((row, i) => { if (!Object.keys(row.x).length) row.x = rows[i - 1].x; });
     // A line without a point in a row is already on its way to the next one.
     for (let i = rows.length - 2; i >= 0; i--) rows[i].x = { ...rows[i + 1].x, ...rows[i].x };
 
     const gap = rows[1].x[ids[1]] - rows[1].x[ids[0]]; // all lines run side by side there
+    // On phones, a title hides the lines behind it. If it would hide only a part of a line, it gets wider and hides all of it.
+    for (const { title, x } of rows) {
+      if (!title) continue;
+      title.style.minWidth = "";
+      const { left, right } = title.getBoundingClientRect();
+      const cut = Object.values(x).filter((at) => Math.abs(origin.left + at - right) < gap / 2);
+      if (cut.length) title.style.minWidth = `${origin.left + Math.max(...cut) + gap / 2 - left}px`;
+    }
     const steps = rows.slice(1).map((to, i) => turns(rows[i], to, ids, gap));
     routes = paths.map((path) => {
       const id = path.dataset.study;

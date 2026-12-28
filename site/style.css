@@ -21,6 +21,9 @@
   --soft: #4d4868;
   --page: #f3f0fa;
   --pink: #ff6fa5;
+  --beisner-2006: #df6200;
+  --capers-2007: #0d9488;
+  --yamanishi-2012: #8a5df0;
   --pic: clamp(3.2rem, 5vw, 4.4rem);
   --gap: clamp(1rem, 2.4vw, 2.2rem);
   color: var(--ink);
@@ -78,16 +81,12 @@ h1 { font-size: clamp(1.7rem, 3.05vw, 2.75rem); line-height: 1.06; }
 
 /* The map. map.mjs draws the lines through the empty <i>s, and .live and .on come from there too. */
 
-.map { position: relative; z-index: 4; --bend: 2.7rem; --track: 0.8rem; }
+.map { position: relative; z-index: 4; }
 .map .heads { position: static; margin-top: 1.4rem; }
-.lines { position: absolute; z-index: 4; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; fill: none; stroke-width: 8; stroke-linecap: round; }
-.lines [data-study="beisner-2006"] { stroke: #df6200; }
-.lines [data-study="capers-2007"] { stroke: #0d9488; }
-.lines [data-study="yamanishi-2012"] { stroke: #8a5df0; }
+.lines { position: absolute; z-index: 4; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; fill: none; stroke-width: 9; stroke-linecap: round; }
 
 .zone { --soft: #c9c3e6; margin-top: var(--bend); padding-bottom: var(--bend); }
 .zone.measurement { --soft: #4d4868; margin-top: 1.2rem; }
-.zone h2 { font-size: clamp(1.35rem, 6.4vw, 1.75rem); }
 .zone .group-title { display: block; padding: 0; }
 .zone .group-title p { margin-top: 0.4rem; text-wrap: balance; }
 
@@ -103,15 +102,13 @@ h1 { font-size: clamp(1.7rem, 3.05vw, 2.75rem); line-height: 1.06; }
 
 .answer { position: relative; z-index: 5; display: flex; align-items: center; }
 .marks { flex: none; display: flex; justify-content: center; }
-.station { position: relative; display: flex; gap: var(--track); height: 1.35rem; padding: 0 0.675rem; }
+.station { display: flex; gap: var(--track); }
 .station i { width: 0; }
-.station::before { content: ""; position: absolute; inset: 0; border: 3px solid var(--ink); border-radius: 99px; background: #fff; }
-.text b { display: block; font-size: 1.25rem; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; }
+.station::before { content: ""; position: absolute; inset: 0; }
+.text b { display: block; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; }
 .text small { font-size: 1rem; line-height: 1.35; color: var(--soft); }
 .nowrap { white-space: nowrap; }
-.extra .station { height: 1.05rem; padding: 0 0.525rem; }
-.extra .station::before { background: var(--ink); border-color: #fff; }
-.measurement .extra .station::before { background: #fff; border-color: var(--ink); }
+.dotted { display: none; }
 .extra .text b { font-size: 1.0625rem; font-weight: 600; }
 
 .live .text { opacity: 0; transform: translateY(0.5rem); transition: opacity 0.25s, transform 0.25s; }
@@ -149,19 +146,41 @@ footer h2 { font-size: 1.12rem; }
 footer ul { display: grid; gap: 0.5rem; margin: 0.5rem 0; }
 footer li { max-width: 95ch; overflow-wrap: anywhere; }
 
-/* Phones: the lines run down the left side, and the texts stand next to them.
+/* Phones: the lines use the whole width, a third for each study. They run through boxes with the answers, and behind the titles.
    In em, so that a large text size in the browser's settings gets this layout too. 56.25em are 900 px at the normal size. */
 @media (width < 56.25em) {
-  .map { --lane-width: 1.65rem; }
-  .map .heads { text-align: center; }
+  .map { --bend: 4rem; --track: 0.95rem; --paper: var(--page); }
+  .zone.meaning { --paper: var(--ink); }
+  .zone.measurement { --paper: #fff; }
+  .map .heads, .zone, .map > .stop { margin-inline: -0.4rem; padding-inline: 0.55rem; }
+  .map .heads { text-align: center; column-gap: 0.45rem; }
   .map .heads .pic { width: 4.4rem; margin-inline: auto; }
   .heads b { word-spacing: 100vw; } /* the year on its own line, for all three */
-  .zone, .map > .stop { padding-inline: 1rem; }
-  .zone.meaning::before { left: calc(3 * var(--lane-width) + 2.4rem); }
-  .stop > :is(h2, h3, div), .zone .group-title { margin-left: calc(3 * var(--lane-width) + 0.7rem); }
-  .split { display: grid; gap: 0.8rem; margin-top: 0.6rem; }
-  .split.extra { margin-top: 2.2rem; }
-  .marks { width: var(--lane-width); margin: 0 calc((2 - var(--lane)) * var(--lane-width) + 0.7rem) 0 calc(var(--lane) * var(--lane-width)); }
+  .stop { display: grid; }
+  .stop > :is(h2, h3) { font-size: 1.3rem; }
+  .zone h2, .last h2 { font-size: min(2rem, 9vw); }
+  .stop > :first-child, .zone .group-title { justify-self: start; z-index: 7; margin-top: -0.6rem; padding: 0.7rem 0.6rem 0.5rem 0.3rem; background: linear-gradient(transparent, var(--paper) 0.6rem); }
+  .last > :first-child, .zone .group-title { position: relative; margin-bottom: -0.6rem; padding-bottom: 1.1rem; background: linear-gradient(transparent, var(--paper) 0.6rem calc(100% - 0.6rem), transparent); }
+
+  .split { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.45rem; --fill: #fff; }
+  .split.extra { margin-top: 2rem; --fill: var(--ink); }
+  .measurement .extra { --fill: var(--page); }
+  .answer { grid-column: var(--first) / span var(--count); justify-content: center; padding: 0.75rem 0.5rem; text-align: center; }
+  .marks { position: absolute; inset: 0; } /* the box */
+  .station::before { border: 4px solid transparent; border-radius: 14px; background: linear-gradient(var(--fill), var(--fill)) padding-box, var(--outline) border-box; }
+  .live .stop:focus-within .station::before { transform: none; }
+  .text { position: relative; color: var(--ink); --soft: #4d4868; }
+  .meaning .extra .text { color: #fff; --soft: #c9c3e6; }
+  /* In small windows, the words shrink a little, so that the longest one still fits. */
+  .text b { font-size: min(1.02rem, 4.2vw); text-wrap: balance; }
+  .answer:has(i + i) b { font-size: min(1.2rem, 5.2vw); }
+  .extra .text b { font-size: min(0.95rem, 4.2vw); }
+  .text small { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } /* only read aloud */
+  .dotted { display: inline; font-size: min(0.95rem, 4vw); color: var(--soft); }
+  .dot { display: inline-block; width: 0.62em; height: 0.62em; margin-right: 0.3em; border-radius: 50%; }
+  .name { white-space: nowrap; }
+  .name + .name { margin-left: 0.7em; }
+
   .cell + .cell { margin-top: 0.2rem; }
 }
 
@@ -185,7 +204,11 @@ footer li { max-width: 95ch; overflow-wrap: anywhere; }
   .split { grid-column: 2 / -1; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: center; margin-right: calc(-1 * var(--gap)); }
   .answer { grid-column: var(--from) / var(--to); padding-right: var(--gap); }
   .marks { width: var(--pic); margin-right: 0.8rem; }
-  .station { height: 1.6rem; padding: 0 0.8rem; }
+  .station { position: relative; height: 1.6rem; padding: 0 0.8rem; }
+  .station::before { border: 3px solid var(--ink); border-radius: 99px; background: #fff; }
+  .extra .station { height: 1.05rem; padding: 0 0.525rem; }
+  .extra .station::before { background: var(--ink); border-color: #fff; }
+  .measurement .extra .station::before { background: #fff; border-color: var(--ink); }
   .text b { font-size: clamp(1.1rem, 1.75vw, 1.6rem); }
 
   .row { scroll-margin-top: calc(var(--pic) + 1.5rem); }
@@ -199,8 +222,14 @@ footer li { max-width: 95ch; overflow-wrap: anywhere; }
 @media print {
   body { -webkit-print-color-adjust: exact; print-color-adjust: exact; } /* or white text ends up on white paper */
   .lines { display: none; }
-  .live :is(.text, .station::before) { opacity: 1; transform: none; transition: none; }
+  .live .text, .live .station::before { opacity: 1; transform: none; transition: none; }
   .more { grid-template-rows: 1fr; visibility: visible; transition: none; }
   .line h3 svg { display: none; }
   .heads { position: static; }
+}
+/* An upright page gets the boxes, as on phones. Their outline is plain there, because some programs draw the colored one wrong. */
+@media print and (width < 56.25em) {
+  .stop { break-inside: avoid; }
+  .stop > :first-child, .zone .group-title { background: none; }
+  .station::before { border: 2px solid; background: var(--fill); }
 }
