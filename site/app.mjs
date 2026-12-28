@@ -20,7 +20,7 @@ const CROPS = {
 let topics = [];
 let ids = []; // the studies, in the order of their lines
 let sources = {}; // where to look up each statement and test
-let results = {}; // the same, but for a test it's the verdict, what it tested and where its result is
+let results = {}; // the same, but for a test it's the verdict, what it tested, what it found and where
 
 // Text
 
@@ -97,7 +97,7 @@ const mapPart = () => `<div class="map">
 const places = (list, lookup) => `<ul class="places">${[...Map.groupBy(list.map((id) => lookup[id]), (s) => s.where)]
   .map(([where, found]) => {
     const phrases = new Set(found.map((s) => `<q>${escape(s.phrase)}</q>`));
-    return `<li>${escape(where)}. Search for ${[...phrases].join(" or ")}</li>`;
+    return `<li>${rich(where)}. Search for ${[...phrases].join(" or ")}</li>`;
   })
   .join("")}</ul>`;
 
@@ -187,7 +187,7 @@ try {
   results = { ...sources };
   for (const { id, hypothesis, evidence } of papers.flatMap((p) => p.tests)) {
     const verdict = evidence.verdict === "neutral" ? "" : `${evidence.verdict[0].toUpperCase()}${evidence.verdict.slice(1)}: `;
-    results[id] = { ...evidence.source, where: `${verdict}${hypothesis.version} ${evidence.source.where}` };
+    results[id] = { ...evidence.source, where: `${verdict}${hypothesis.version} Result: ${evidence.result} See ${evidence.source.where}` };
   }
 
   app.innerHTML = mapPart() + tablePart() + papersPart(papers);
